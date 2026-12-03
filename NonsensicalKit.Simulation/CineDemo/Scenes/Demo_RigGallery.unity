@@ -1172,7 +1172,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1362202995}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: f9dfa5b682dcd46bda6128250e975f58, type: 3}
   m_Name: 
@@ -1189,7 +1189,7 @@ MonoBehaviour:
     LookAtTarget: {fileID: 0}
     CustomLookAtTarget: 0
   Lens:
-    FieldOfView: 36.533928
+    FieldOfView: 40
     OrthographicSize: 10
     NearClipPlane: 0.1
     FarClipPlane: 1000
@@ -1216,8 +1216,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1362202995}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.046965193, y: -0.35381517, z: 0.017791864, w: 0.93396604}
-  m_LocalPosition: {x: 2.3, y: 1.9, z: -2.6}
+  m_LocalRotation: {x: 0.011007954, y: 0.39715016, z: -0.004764006, w: 0.9176753}
+  m_LocalPosition: {x: -4.899719, y: 1.7112668, z: -4.600524}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -2793,6 +2793,17 @@ MonoBehaviour:
   m_OutputVcam: {fileID: 1362202996}
   m_GameVcam: {fileID: 379236639}
   m_MinTargetDistance: 0.35
+  m_GizmoColors:
+    label: {r: 0.103773475, g: 1, b: 0.6091693, a: 1}
+    frustum: {r: 0.35, g: 0.75, b: 1, a: 0.95}
+    matchPoint: {r: 1, g: 0.45, b: 0.85, a: 0.95}
+    lookAt: {r: 1, g: 0.85, b: 0.2, a: 0.9}
+    lookAtPath: {r: 1, g: 0.75, b: 0.15, a: 0.9}
+    follow: {r: 0.4, g: 1, b: 0.55, a: 0.9}
+    rigGuide: {r: 0.4, g: 0.85, b: 1, a: 0.7}
+    rigPath: {r: 0, g: 1, b: 1, a: 1}
+    splinePath: {r: 1, g: 0.55, b: 0.2, a: 0.9}
+    handheld: {r: 1, g: 0.45, b: 0.3, a: 0.85}
 --- !u!4 &1617273772
 Transform:
   m_ObjectHideFlags: 0
@@ -3069,7 +3080,7 @@ Camera:
     width: 1
     height: 1
   near clip plane: 0.1
-  far clip plane: 5000
+  far clip plane: 1000
   field of view: 40
   orthographic: 0
   orthographic size: 10
@@ -3136,8 +3147,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1756453549}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.08715574, y: 0, z: 0, w: 0.9961947}
-  m_LocalPosition: {x: 0, y: 2, z: -6}
+  m_LocalRotation: {x: 0.011007954, y: 0.39715016, z: -0.004764006, w: 0.9176753}
+  m_LocalPosition: {x: -4.899719, y: 1.7112668, z: -4.600524}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
