@@ -138,7 +138,7 @@ namespace CineShot.Samples
             {
                 string line = "状态：" + StateLabel(player.State) + "　时间：" + time.ToString("0.00") + "s"
                               + "　求解：" + CinePerfProbe.AverageMs.ToString("0.000") + "ms"
-                              + "\n快捷键：空格=播放　I=打断　R=续播　S=停止";
+                              + "\n快捷键：空格=播放　I=打断(暂停)　R=续播　S=停止";
                 if (m_Title == null)
                     line = title + "\n" + detail + "\n" + line;
                 m_Status.text = line;
@@ -226,6 +226,9 @@ namespace CineShot.Samples
                 case CineState.Playing: return "播放中";
                 case CineState.PausedResumable: return "已打断可续播";
                 case CineState.BlendingOut: return "交权混合中";
+                case CineState.Released: return "已交还可接回";
+                case CineState.BlendingIn: return "接回混合中";
+                case CineState.Holding: return "定格运镜";
                 default: return state.ToString();
             }
         }
