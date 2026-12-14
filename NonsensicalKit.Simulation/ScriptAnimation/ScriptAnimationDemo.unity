@@ -880,6 +880,9 @@ MonoBehaviour:
   m_moveSpeed: 1.6
   m_moveMode: 1
   m_rotateSpeed: 90
+  m_reverseFacing: 0
+  m_followMoveDirection: 0
+  m_autoSyncDuration: 1
   m_earlyTurnDistance: 1
   m_backDistance: 0.8
   m_moveCurve:
@@ -1321,6 +1324,9 @@ MonoBehaviour:
   m_moveSpeed: 2
   m_moveMode: 0
   m_rotateSpeed: 90
+  m_reverseFacing: 0
+  m_followMoveDirection: 0
+  m_autoSyncDuration: 1
   m_earlyTurnDistance: 1
   m_backDistance: 0.8
   m_moveCurve:
@@ -2000,6 +2006,9 @@ MonoBehaviour:
   m_moveSpeed: 2.5
   m_moveMode: 1
   m_rotateSpeed: 120
+  m_reverseFacing: 0
+  m_followMoveDirection: 0
+  m_autoSyncDuration: 1
   m_earlyTurnDistance: 1
   m_backDistance: 0.8
   m_moveCurve:
@@ -2344,6 +2353,9 @@ MonoBehaviour:
   m_moveSpeed: 2.2
   m_moveMode: 1
   m_rotateSpeed: 100
+  m_reverseFacing: 0
+  m_followMoveDirection: 0
+  m_autoSyncDuration: 1
   m_earlyTurnDistance: 1
   m_backDistance: 0.8
   m_moveCurve:
@@ -7797,7 +7809,7 @@ MonoBehaviour:
   m_downWorldAxis: {x: 0, y: -1, z: 0}
   m_ikTarget: {fileID: 433691813}
   m_followIkTargetInPlayMode: 0
-  m_linkMeasureJointIds: 4882000048820000247b0000247b0000e2810000e2810000947a0000947a0000dc820000dc82000092800000
+  m_linkMeasureJointIds: 66be000066be00006eb800006eb8000010be000010be000006b8000006b80000eabe0000eabe0000fcbc0000
   m_jointSpeed: 60
   m_jointAcceleration: 90
   m_ikIterations: 24
@@ -12975,7 +12987,7 @@ MonoBehaviour:
   m_downWorldAxis: {x: 0, y: -1, z: 0}
   m_ikTarget: {fileID: 0}
   m_followIkTargetInPlayMode: 0
-  m_linkMeasureJointIds: e8830000e8830000467c0000467c0000e07a0000e07a0000ce7a0000ce7a0000507b0000507b00009e7c00009e7c0000ea7d0000
+  m_linkMeasureJointIds: c6bf0000c6bf000058b9000058b9000042b8000042b8000038b8000038b8000092b8000092b80000a8b90000a8b90000a4ba0000
   m_jointSpeed: 75
   m_jointAcceleration: 120
   m_ikIterations: 24
@@ -15306,6 +15318,74 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1281789165}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &1284047635
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1284047638}
+  - component: {fileID: 1284047637}
+  - component: {fileID: 1284047636}
+  m_Layer: 0
+  m_Name: EventSystem
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1284047636
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1284047635}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f231c4fb786f3946a6b90b886c48677, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_SendPointerHoverToParent: 1
+  m_HorizontalAxis: Horizontal
+  m_VerticalAxis: Vertical
+  m_SubmitButton: Submit
+  m_CancelButton: Cancel
+  m_InputActionsPerSecond: 10
+  m_RepeatDelay: 0.5
+  m_ForceModuleActive: 0
+--- !u!114 &1284047637
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1284047635}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 76c392e42b5098c458856cdf6ecaaaa1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_FirstSelected: {fileID: 0}
+  m_sendNavigationEvents: 1
+  m_DragThreshold: 10
+--- !u!4 &1284047638
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1284047635}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 3
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1286322882
 GameObject:
   m_ObjectHideFlags: 0
@@ -16667,6 +16747,9 @@ MonoBehaviour:
   m_moveSpeed: 1.8
   m_moveMode: 1
   m_rotateSpeed: 100
+  m_reverseFacing: 0
+  m_followMoveDirection: 0
+  m_autoSyncDuration: 1
   m_earlyTurnDistance: 1
   m_backDistance: 0.8
   m_moveCurve:
@@ -19658,11 +19741,12 @@ MonoBehaviour:
   m_primaryForkSpeed: 0.7
   m_defaultPrimaryForkTravelOffset: 0
   m_defaultPrimaryForkPlaceOffset: 0.8
-  m_defaultPrimaryForkLiftOffset: 1
   m_secondaryForkSpeed: 0.8
   m_defaultSecondaryForkTravelOffset: 0
   m_defaultSecondaryForkPlaceOffset: 0.8
-  m_defaultSecondaryForkLiftOffset: 1
+  m_defaultLiftOffset: 1
+  m_defaultCargoSwapHoldFrames: 5
+  m_holdMigrated: 1
   m_homePosition: {x: 20, y: 0.5, z: 7}
   m_hasHome: 1
 --- !u!1 &1705476721
@@ -23585,6 +23669,9 @@ MonoBehaviour:
   m_moveSpeed: 2.2
   m_moveMode: 0
   m_rotateSpeed: 90
+  m_reverseFacing: 0
+  m_followMoveDirection: 0
+  m_autoSyncDuration: 1
   m_earlyTurnDistance: 1.3
   m_backDistance: 0.8
   m_moveCurve:
@@ -23898,6 +23985,9 @@ MonoBehaviour:
   m_moveSpeed: 2
   m_moveMode: 0
   m_rotateSpeed: 90
+  m_reverseFacing: 0
+  m_followMoveDirection: 0
+  m_autoSyncDuration: 1
   m_earlyTurnDistance: 1
   m_backDistance: 0.8
   m_moveCurve:
@@ -24495,7 +24585,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: f56c311b6adf9974d922836b90dd54b7, type: 2}
+  - {fileID: 0}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
