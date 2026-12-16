@@ -49,14 +49,15 @@ public static class SyncPackageSamples
                 continue;
 
             string suffix = folderName.Substring(AssetPrefix.Length).ToLowerInvariant();
-            string kitDir = Path.Combine(kitsRoot, KitPrefix + suffix);
+            string kitFolderName = KitPrefix + suffix;
+            string kitDir = Path.Combine(kitsRoot, kitFolderName);
             if (!Directory.Exists(kitDir))
             {
                 Debug.LogWarning("No kit for " + folderName + " at " + kitDir);
                 continue;
             }
 
-            plan.AppendLine(folderName + "  ->  " + KitPrefix + suffix + "/Samples~");
+            plan.AppendLine(folderName + "  ->  " + kitFolderName + "/Samples~");
             pairCount++;
         }
 

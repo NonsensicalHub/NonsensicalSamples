@@ -12,7 +12,7 @@
 - 定时刷新当前类型列表；字段释义按机型文档映射成中文。
 
 ### 不做什么
-- **尽量不改** `Assets/Frame/BizKit/WMS/Scripts/EquipmentInfos/**`（面板 UI 框架）。
+- **尽量不改** `Packages/com.nonsensicallab.nonsensicalkit.frame.wms/WMS/Scripts/EquipmentInfos/**`（面板 UI 框架）。
 - **不破坏** 框架离线 Mock：`EquipmentSimulationDataGenerator` 必须能独立跑（无本目录脚本时 Offline 仍出随机详情）。
 - 不改 Hikvision / MQTT Bridge 核心，除非用户明确要求。
 - 不要强制改 `DataExample` 场景挂载；组件由用户自己挂。
@@ -53,15 +53,15 @@ EquipmentInfoLiveRefresher // 订阅 showEquipment，每秒 RefreshVisible(type)
 
 | 路径 | 职责 |
 |------|------|
-| `Assets/Scripts/EquipmentStatus/EquipmentStatusCollector.cs` | 订阅数据源 → Cache |
-| `Assets/Scripts/EquipmentStatus/EquipmentStatusCache.cs` | 点位缓存 |
-| `Assets/Scripts/EquipmentStatus/EquipmentInfoQueryService.cs` | 注册/注销 `GetEquipmentInfo`；挂起 Mock |
-| `Assets/Scripts/EquipmentStatus/EquipmentInfoLiveRefresher.cs` | 按类型 1s 刷新 |
-| `Assets/Scripts/EquipmentStatus/EquipmentStatusFormatter.cs` | `DetectKind` + `Build` 分流 |
-| `Assets/Scripts/EquipmentStatus/Formatting/*Builder.cs` | 各机型字段组装与释义 |
-| `Assets/Scripts/EquipmentStatus/Formatting/EquipmentStatusFormatUtil.cs` | 共用工具 / PartConfig 标签 |
-| `Assets/Frame/.../EquipmentSimulationDataGenerator.cs` | 框架 Offline Mock（勿删核心逻辑） |
-| `Assets/Frame/.../EquipmentInfoManager.cs` | 仅允许保留/使用已有的 `RefreshVisible` |
+| `Assets/Hikvision/EquipmentStatus/EquipmentStatusCollector.cs` | 订阅数据源 → Cache |
+| `Assets/Hikvision/EquipmentStatus/EquipmentStatusCache.cs` | 点位缓存 |
+| `Assets/Hikvision/EquipmentStatus/EquipmentInfoQueryService.cs` | 注册/注销 `GetEquipmentInfo`；挂起 Mock |
+| `Assets/Hikvision/EquipmentStatus/EquipmentInfoLiveRefresher.cs` | 按类型 1s 刷新 |
+| `Assets/Hikvision/EquipmentStatus/EquipmentStatusFormatter.cs` | `DetectKind` + `Build` 分流 |
+| `Assets/Hikvision/EquipmentStatus/Formatting/*Builder.cs` | 各机型字段组装与释义 |
+| `Assets/Hikvision/EquipmentStatus/Formatting/EquipmentStatusFormatUtil.cs` | 共用工具 / PartConfig 标签 |
+| `Packages/com.nonsensicallab.nonsensicalkit.frame.wms/WMS/Scripts/ConfigScripts/EquipmentSimulationDataGenerator.cs` | 框架 Offline Mock（勿删核心逻辑） |
+| `Packages/com.nonsensicallab.nonsensicalkit.frame.wms/WMS/Scripts/EquipmentInfos/EquipmentInfoManager.cs` | 仅允许保留/使用已有的 `RefreshVisible` |
 
 ### 面板契约（勿破坏）
 
@@ -196,7 +196,7 @@ Inspector（默认都勾选）：
 ### 约束
 - 不要大改 Frame/EquipmentInfos
 - 保持 EquipmentSimulationDataGenerator 离线可独立运行
-- 新代码放 Assets/Scripts/EquipmentStatus/
+- 新代码放 Assets/Hikvision/EquipmentStatus/
 ```
 
 ---
@@ -211,4 +211,4 @@ Inspector（默认都勾选）：
 
 ---
 
-*文档位置：`Assets/Scripts/EquipmentStatus/HANDOFF.md`。变更架构时请同步更新本文第 2、5 节。*
+*文档位置：`Assets/Hikvision/EquipmentStatus/HANDOFF.md`。变更架构时请同步更新本文第 2、5 节。*

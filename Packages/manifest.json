@@ -1,14 +1,12 @@
 {
   "dependencies": {
     "com.cysharp.unitask": "https://github.com/Cysharp/UniTask.git?path=src/UniTask/Assets/Plugins/UniTask",
-    "com.nonsensicallab.nonsensicalkit.cineshot": "file:../Kits/com.nonsensicallab.nonsensicalkit.cineshot",
     "com.nonsensicallab.nonsensicalkit.core": "file:../Kits/com.nonsensicallab.nonsensicalkit.core",
     "com.nonsensicallab.nonsensicalkit.daglogic": "file:../Kits/com.nonsensicallab.nonsensicalkit.daglogic",
     "com.nonsensicallab.nonsensicalkit.digitaltwin": "file:../Kits/com.nonsensicallab.nonsensicalkit.digitaltwin",
     "com.nonsensicallab.nonsensicalkit.frame": "file:../Kits/com.nonsensicallab.nonsensicalkit.frame",
     "com.nonsensicallab.nonsensicalkit.frame.wms": "file:../Kits/com.nonsensicallab.nonsensicalkit.frame.wms",
     "com.nonsensicallab.nonsensicalkit.gameplay": "file:../Kits/com.nonsensicallab.nonsensicalkit.gameplay",
-    "com.nonsensicallab.nonsensicalkit.naughtyattributes": "file:../Kits/com.nonsensicallab.nonsensicalkit.naughtyattributes",
     "com.nonsensicallab.nonsensicalkit.practicum": "file:../Kits/com.nonsensicallab.nonsensicalkit.practicum",
     "com.nonsensicallab.nonsensicalkit.scriptanimation": "file:../Kits/com.nonsensicallab.nonsensicalkit.scriptanimation",
     "com.nonsensicallab.nonsensicalkit.setting": "file:../Kits/com.nonsensicallab.nonsensicalkit.setting",

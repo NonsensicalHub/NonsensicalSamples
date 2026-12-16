@@ -2,9 +2,9 @@
 
 现场车号与 RCS 地图简称以 **`HikvisionAgvSiteConfig`** 为准（`Assets/Resources/CusConfigs/HikvisionAgvSiteConfig.asset`）。当前默认：一楼 **AA** 车 **12497**；二楼 **BB** 车 **30395 / 30396 / 30397 / 30399 / 30400 / 30402**。车不跨层。
 
-脚本位置：`Assets/Scripts/HikvisionAgv/Network/`（请求基类、状态/任务查询、Bridge、TwinActor；DTO 在 `Network/Models/`）。
+脚本位置：请求在 `Assets/Hikvision/Hikvision/Network/`（请求基类、状态/任务查询、Bridge、磁带后端）。孪生 Actor 在 `Assets/Hikvision/HikvisionAgv/Runtime/HikvisionAgvTwinActor.cs`。
 
-菜单 **Tools → 海康AGV → 接口与孪生测试**：直连 RCS 测接口；「驱动孪生」注入模板；「录制回放」按 StatusRequest 同样的一层一次 queryAgvStatus 记全车状态（带时间戳 JSONL），再按时间顺序 `IOCC.Publish` 回放。
+菜单 **Tools / NonsensicalKit / Frame / 海康 / 接口与孪生测试**：直连 RCS 测接口；「驱动孪生」注入模板；「录制回放」按 StatusRequest 同样的一层一次 queryAgvStatus 记全车状态（带时间戳 JSONL），再按时间顺序 `IOCC.Publish` 回放。
 
 ## 关键约定
 
@@ -25,7 +25,7 @@
 
 ## 2. PartConfig（DataHub）
 
-菜单：**Tools → 海康AGV → 生成现场 PartConfig（7台）**
+在 `HikvisionAgvSiteConfig` 上用按钮 **根据配置生成 AGV PartConfig**（输出 `Assets/Resources/PartConfigs`）。
 
 `partID` = 纯数字车号。点位顺序由 `HikvisionStatusPointCodes.All` 约定（Index = `pointConfigs` 下标）。
 
@@ -73,7 +73,7 @@ Task: 按需，每车 1 次 POST（agvCode=车号）
 
 ## 6. 录制回放（编辑器）
 
-菜单 **Tools → 海康AGV → 接口与孪生测试** → **录制回放**：
+菜单 **Tools / NonsensicalKit / Frame / 海康 / 接口与孪生测试** → **录制回放**：
 
 1. **录制**：不需要 Play。周期默认 0.5s（上一拍未结束则跳过）。勾选「全部楼层」则按现场配置逐层 POST `queryAgvStatus`，否则只录当前层。每层应答含该层全部车，带 unix 毫秒时间戳，写入所选目录的 `agv-status-yyyyMMdd-HHmmss.jsonl`（默认项目根下 `AgvStatusRecords/`）。失败帧也会写入，回放时跳过。
 2. **回放**：加载 JSONL，Play 且场景有 `HikvisionDataBridge` 后按时间戳顺序 `IOCC.Publish(HikvisionAgvStatusRaw, map, data[])`，与运行时 StatusRequest 同一条链路。支持速度、循环、单帧步进。回放前请关掉场景里的 `HikvisionAgvStatusRequest`，避免真车轮询覆盖。

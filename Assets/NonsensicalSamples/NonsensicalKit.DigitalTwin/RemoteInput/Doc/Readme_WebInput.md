@@ -4,16 +4,15 @@
 
 ## 📦 文件说明
 
-- **remote-input.js** - 核心库文件（必需）
-- **example.html** - 交互式使用示例（推荐）
-- **云渲染远程输入功能.html** - 完整功能的演示页面
+- **remoteInput.js** - 核心库文件（必需）
+- **WebInput.html** - 交互式使用示例
 
 ## 🚀 快速开始
 
 ### 1. 引入库文件
 
 ```html
-<script src="remote-input.js"></script>
+<script src="remoteInput.js"></script>
 ```
 
 ### 2. 基本使用
@@ -518,13 +517,13 @@ RemoteInput.onConnectionChange((status) => {
 
 ## 🎨 示例页面特性
 
-[example.html](file://c:\Users\liwu\Desktop\RemoteInput\example.html) 提供了一个完整的交互式示例，包含以下特性：
+[WebInput.html](WebInput.html) 提供了一个完整的交互式示例，包含以下特性：
 
 - **独立WebSocket控制**：可以单独控制WebSocket的连接和断开
 - **实时状态反馈**：连接状态、监听状态、发送状态实时更新
 - **事件日志**：详细记录所有输入事件，最多保留50条
 
-打开 [example.html](file://c:\Users\liwu\Desktop\RemoteInput\example.html) 即可体验完整功能！
+打开 [WebInput.html](WebInput.html) 即可体验完整功能！
 
 ## 📝 注意事项
 
@@ -568,7 +567,7 @@ RemoteInput.onConnectionChange((status) => {
 - 确认`enableSending(true)`已调用
 
 ### WebSocket断开不正常
-- 确保使用最新版本的 remote-input.js
+- 确保使用最新版本的 remoteInput.js
 - 调用 `enableWebSocket(false)` 会正确清理连接
 - 检查是否有其他地方调用了 `enableWebSocket(true)`
 

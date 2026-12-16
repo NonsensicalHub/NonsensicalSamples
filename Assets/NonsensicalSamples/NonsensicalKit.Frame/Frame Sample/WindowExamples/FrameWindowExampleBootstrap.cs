@@ -34,7 +34,7 @@ public class FrameWindowExampleBootstrap : MonoBehaviour
         {
             Debug.LogError(
                 $"[FrameWindowExample] Resources.Load 失败: \"{m_windowShellResourcePath}\"。" +
-                "请确认 FrameSample/WmsDemo/Resources/设备管理/Window/Window.prefab 仍在工程中。");
+                "请确认已导入 frame.wms 的 WmsDemo，且 Resources/设备管理/Window/Window.prefab 在工程中。");
             return;
         }
 

@@ -2,7 +2,7 @@
 
 温度场可视化演示：离散传感器 → IDW 插值 → 体积云图 / 切片 / 等温面。
 
-核心库仍在包内 `Packages/com.nonsensicallab.nonsensicalkit.simulation/TemperatureVisualization/`。本目录只包含演示场景与 Demo 脚本。
+核心库在本包 `TemperatureVisualization/`（`Scripts/`、`Shaders/`、`Docs/`）。本示例目录只包含演示场景与 Demo 脚本。
 
 ## 使用
 

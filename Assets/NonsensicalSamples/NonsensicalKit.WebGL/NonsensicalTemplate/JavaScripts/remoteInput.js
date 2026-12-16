@@ -4,7 +4,7 @@
  * 功能：监听鼠标/键盘输入事件，序列化为JSON消息,通过WebSocket或Unity WebGL发送
  * 
  * 使用方法：
- * 1. 引入此文件：<script src="remote-input.js"></script>
+ * 1. 引入此文件：<script src="remoteInput.js"></script>
  * 2. 配置参数：RemoteInput.configure({ wsAddress: '127.0.0.1', wsPort: 9099 })
  * 3. 启动监听：RemoteInput.start()
  * 4. 停止监听：RemoteInput.stop()
