@@ -1,0 +1,202 @@
+MenuItem	Tools/Cine/兼容性与能力报告
+MenuItem	Tools/Cine/复制为变体 %#&d
+MenuItem	Tools/Cine/镜头配置
+MenuItem	Tools/Cine/镜头库 %#&l
+MenuItem	Tools/Cine/分镜表 %#&b
+CreateAssetMenu	CineShot/分镜资产
+CreateAssetMenu	CineShot/样条资产
+CreateAssetMenu	CineShot/缓动曲线
+CreateAssetMenu	CineShot/镜头资产
+MenuItem	Tools/NonsensicalKit/批量修改/批量添加MeshCollider
+MenuItem	Tools/NonsensicalKit/AssestBundle辅助工具
+MenuItem	Tools/NonsensicalKit/批量修改/清除无实体对象盒子碰撞体
+MenuItem	Tools/NonsensicalKit/批量修改/自动添加自适应大小盒子碰撞器包括子物体
+MenuItem	Tools/NonsensicalKit/批量修改/自动添加自适应大小盒子碰撞器
+MenuItem	Tools/NonsensicalKit/批量修改/组件内容修改器
+MenuItem	Tools/NonsensicalKit/批量修改/组件挂载修改器
+MenuItem	Tools/NonsensicalKit/GUIStyleViewer
+MenuItem	Tools/NonsensicalKit/快速命名工具
+MenuItem	Tools/NonsensicalKit/Items/检测资源重名
+MenuItem	Tools/NonsensicalKit/Items/刷新项目文件
+MenuItem	Tools/NonsensicalKit/Items/开启持久存储文件夹
+MenuItem	Tools/NonsensicalKit/Items/根据名称排序
+MenuItem	Tools/NonsensicalKit/检测聚合器枚举值重复
+MenuItem	Tools/NonsensicalKit/Items/查找场景中的丢失脚本
+MenuItem	Tools/NonsensicalKit/Prefs修改器
+MenuItem	Tools/NonsensicalKit/项目备忘录
+MenuItem	Tools/NonsensicalKit/批量修改/修改子物体名称
+MenuItem	Tools/NonsensicalKit/设置默认字体
+MenuItem	Tools/NonsensicalKit/Package Manager
+MenuItem	Tools/NonsensicalKit/日志过滤
+MenuItem	Assets/Create/NonsensicalKit/CreateConfigObject
+CreateAssetMenu	
+MenuItem	Tools/NonsensicalKit/Init NonsensicalSetting|初始化配置文件
+MenuItem	Tools/NonsensicalKit/TMP 中文配置重建
+CreateAssetMenu	ScriptableObjects/NonsensicalLogConfig
+ContextMenu	Set All Config
+ContextMenu	Load Json
+ContextMenu	Create Json
+MenuItem	Tools/NonsensicalKit/设置 JSON 编辑器
+CreateAssetMenu	ScriptableObjects/SettingConfig
+ContextMenu	test
+ContextMenu	逻辑条件/创建空根（或组，无子项）
+ContextMenu	设置节点ID为物体名称
+CreateAssetMenu	ScriptableObjects/DAG
+MenuItem	Assets/Open DAG Editor
+MenuItem	Tools/NonsensicalKit/Updater
+CreateAssetMenu	ScriptableObjects/PartConfigData
+ContextMenu	RunningStatus/测试设为运行
+ContextMenu	RunningStatus/测试设为停止
+ContextMenu	ShaperAction/测试开始
+ContextMenu	ShaperAction/测试停止
+ContextMenu	ShaperAction/复位到初始位置
+AddComponentMenu	DigitalTwin/输送线管理
+ContextMenu	长度/用轴向缩放写入长度
+ContextMenu	自动连接/正转下游
+ContextMenu	自动连接/反转下游
+ContextMenu	自动连接/前后工位
+ContextMenu	FlipConveyor/测试翻转到上位
+ContextMenu	FlipConveyor/测试翻转到下位
+ContextMenu	JackTransfer/测试抢货并顶升
+ContextMenu	JackTransfer/测试落下并交还
+ContextMenu	Lifter/瞬移到测试高度
+ContextMenu	Lifter/升降步进 +高度
+ContextMenu	Lifter/升降步进 -高度
+ContextMenu	Lifter/应用测试皮带信号
+ContextMenu	FilmWrap/从货物包围盒拟合尺寸
+ContextMenu	FilmWrap/测试开始
+ContextMenu	FilmWrap/测试停止
+ContextMenu	TurntableFilmWrap/从货物包围盒拟合尺寸
+ContextMenu	TurntableFilmWrap/测试开始
+ContextMenu	TurntableFilmWrap/测试停止
+ContextMenu	ResetZeroState
+ContextMenu	ResetRobotState
+MenuItem	Tools/NonsensicalKit/Anchor Editor
+MenuItem	Tools/DigitalTwin/俯视方向配置
+MenuItem	CONTEXT/ConveyorLineManager/打开俯视方向配置
+MenuItem	CONTEXT/ConveyorPartMotion/打开俯视方向配置
+CreateAssetMenu	ScriptableObjects/MqttClientConfig
+CreateAssetMenu	ScriptableObjects/SocketIOConfig
+ContextMenu	Stacker/校验轴向与货位映射
+ContextMenu	Stacker/瞬移到测试货位
+ContextMenu	Stacker/行走步进 +排
+ContextMenu	Stacker/行走步进 -排
+ContextMenu	Stacker/升降步进 +层
+ContextMenu	Stacker/升降步进 -层
+ContextMenu	Stacker/货叉伸出测试
+ContextMenu	Stacker/货叉回零
+CreateAssetMenu	ScriptableObjects/AlarmDetailsConfig
+CreateAssetMenu	ScriptableObjects/DeviceIDConfig
+CreateAssetMenu	ScriptableObjects/EquipmentImageConfig
+CreateAssetMenu	ScriptableObjects/LifterAlarmCategoryConfig
+CreateAssetMenu	ScriptableObjects/RealTimeAlarmInfo
+CreateAssetMenu	ScriptableObjects/StackerAlarmCategoryConfig
+CreateAssetMenu	ScriptableObjects/EquipmentElementIconConfig
+CreateAssetMenu	ScriptableObjects/HikvisionAgvSiteConfig
+MenuItem	Tools/海康AGV/接口与孪生测试
+MenuItem	Tools/海康AGV/导入海康AGV地图到路网
+MenuItem	Tools/Frame/Component Copier
+MenuItem	Tools/Frame/Sync LibVLC Define
+MenuItem	Tools/Frame/Git Package Importer
+MenuItem	Tools/Frame/JSON Binding Editor
+MenuItem	Tools/Frame/Reverse Selected Clip
+MenuItem	Tools/Frame/缩略图生成器
+CreateAssetMenu	ScriptableObjects/TwinDataSourceConfig
+CreateAssetMenu	ScriptableObjects/URLBaseConfig
+CreateAssetMenu	ScriptableObjects/CameraControlConfig
+ContextMenuItem	设为默认值
+MenuItem	Tools/Frame/MQTT 测试客户端
+CreateAssetMenu	Framework/SubScene Config
+ContextMenu	打印所有场景状态
+AddComponentMenu	Layout/Fan Layout Group
+ContextMenu	Cache Current As Original
+ContextMenu	Expand
+ContextMenu	Collapse
+ContextMenu	Toggle
+ContextMenu	Expand Instant
+ContextMenu	Collapse Instant
+AddComponentMenu	UI/UI World Line Connector
+ContextMenuItem	设置当前坐标为值
+CreateAssetMenu	Config/DetailLabelConfig
+ContextMenuItem	设置文本
+AddComponentMenu	Frame Sample/HighlightPlus Focus Highlight
+ContextMenu	禁用 Timeline 相机轨
+ContextMenu	启用 Timeline 相机轨
+ContextMenu	切换 Timeline 相机轨
+MenuItem	Tools/FrameSample/Build Window Example Scene
+AddComponentMenu	
+MenuItem	Tools/ScriptAnimation/刷新全部 ScriptAnim 轨时长
+MenuItem	Tools/ScriptAnimation/打开路网图
+MenuItem	CONTEXT/PathNetwork/打开路网图
+MenuItem	Tools/ScriptAnimation/将选中片段对齐到货物切换
+MenuItem	Tools/ScriptAnimation/检查当前 Timeline
+ContextMenu	重建透明目标
+ContextMenu	添加姿态（捕获当前）
+ContextMenu	立即应用姿态
+ContextMenu	从当前姿态捕获 Rest
+ContextMenu	恢复 Rest 姿态
+ContextMenu	从当前位姿捕获 Home
+ContextMenu	重建缠膜目标
+ContextMenu	烘焙路径
+ContextMenu	从货物同步立方体尺寸
+ContextMenu	收集子物体
+ContextMenu	生成纸箱节点树
+ContextMenu	清除节点树
+ContextMenu	从当前姿态捕获默认状态
+ContextMenu	收集子节点
+ContextMenu	自动链接邻近节点
+ContextMenu	将配置路径设为单向
+ContextMenu	断开配置的最短路径
+ContextMenu	在配置的两点间插入节点
+ContextMenu	清除所有邻接
+ContextMenu	清除错误邻居
+ContextMenu	健康性检测（全连通）
+ContextMenu	按位置排序节点
+ContextMenu	按名称排序节点
+ContextMenu	自动重命名节点
+ContextMenu	从当前姿态捕获 Home 关节角
+ContextMenu	打印当前姿态
+ContextMenu	从轴点测量连杆长度
+ContextMenu	从当前位置捕获 Home
+ContextMenu	检测子节点
+ContextMenu	清空
+ContextMenu	智能连接
+MenuItem	Tools/Vector Visualizer/Settings
+CreateAssetMenu	ScriptableObjects/CollectMissionData
+CreateAssetMenu	ScriptableObjects/MissionData
+CreateAssetMenu	ScriptableObjects/ObjectMoveMissionData
+CreateAssetMenu	NonsensicalKit/ScriptableObject/UnitData
+CreateAssetMenu	NonsensicalKit/ScriptableObject/ItemData
+ContextMenu	重新收集 TMP 文本
+MenuItem	Assets/Create/NonsensicalKit/UGUI/CreateListTable
+MenuItem	Tools/NonsensicalKit/UGUI/预制体字体修改
+MenuItem	Tools/NonsensicalKit/UGUI/自动自适应锚点
+CreateAssetMenu	ScriptableObjects/UIPositionConfig
+CreateAssetMenu	ScriptableObjects/IconInit
+MenuItem	First Button
+MenuItem	sampleSprite1
+MenuItem	sampleSprite2
+MenuItem	GameObject/Nonsensical/UI/ScrollTable
+MenuItem	GameObject/Nonsensical/UI/ScrollViewEx
+MenuItem	GameObject/Nonsensical/UI/ScrollView
+MenuItem	GameObject/Nonsensical/UI/ScrollView_MK2
+CreateAssetMenu	Warehouse Simulation/Scenario
+CreateAssetMenu	Warehouse Simulation/Conveyor Map
+CreateAssetMenu	Warehouse Simulation/Strategy Profile
+CreateAssetMenu	Warehouse Simulation/Bindings Asset
+MenuItem	Tools/NonsensicalKit/Warehouse Simulation/添加 UI Toolkit 面板
+MenuItem	Tools/仓储仿真/切换为 UI Toolkit
+MenuItem	Assets/Create/Warehouse Simulation/默认配置包
+MenuItem	Window/Warehouse Simulation/输送地图编辑器
+MenuItem	Tools/Warehouse Simulation/Run Zone Kernel Self-Tests
+MenuItem	Tools/Warehouse Simulation/Run All Warehouse Sim Self-Tests
+MenuItem	Assets/Warehouse Simulation/导出 Scenario 为 JSON
+MenuItem	Assets/Warehouse Simulation/从 JSON 导入到 Scenario
+MenuItem	Assets/Create/Warehouse Simulation/Scenario From JSON…
+MenuItem	Tools/Warehouse Simulation/Run Scenario JSON Self-Tests
+AddComponentMenu	NonsensicalKit/WebGL/WebBridge
+AddComponentMenu	NonsensicalKit/WebGL/FileSelector
+AddComponentMenu	NonsensicalKit/WebGL/Iframe
+AddComponentMenu	NonsensicalKit/WebGL/InputDeviceSend
+AddComponentMenu	NonsensicalKit/WebGL/MQTT
+AddComponentMenu	NonsensicalKit/WebGL/SocketIO

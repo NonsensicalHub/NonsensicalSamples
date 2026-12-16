@@ -1,0 +1,3 @@
+[submodule "Kits"]
+	path = Kits
+	url = https://github.com/NonsensicalHub/NonsensicalKit.git

@@ -1,0 +1,52 @@
+[0506/111755.193:ERROR:backend_impl.cc(2020)] Invalid file version or magic
+[0507/142432.290:ERROR:gpu_init.cc(446)] Passthrough is not supported, GL is disabled, ANGLE is 
+[0508/155035.920:WARNING:task_impl.cc(32)] No task runner for threadId 0
+[0509/101757.039:ERROR:gpu_init.cc(446)] Passthrough is not supported, GL is disabled, ANGLE is 
+[0518/091824.173:WARNING:task_impl.cc(32)] No task runner for threadId 0
+[0518/092828.347:ERROR:gpu_init.cc(446)] Passthrough is not supported, GL is disabled, ANGLE is 
+[0520/091220.155:ERROR:gpu_init.cc(446)] Passthrough is not supported, GL is disabled, ANGLE is 
+[0521/101433.938:ERROR:gpu_init.cc(446)] Passthrough is not supported, GL is disabled, ANGLE is 
+[0521/155908.988:WARNING:task_impl.cc(32)] No task runner for threadId 0
+[0525/091440.908:WARNING:task_impl.cc(32)] No task runner for threadId 0
+[0608/173903.055:ERROR:gpu_init.cc(446)] Passthrough is not supported, GL is disabled, ANGLE is 
+[0703/140843.888:WARNING:task_impl.cc(32)] No task runner for threadId 0
+[0714/173740.013:ERROR:gpu_init.cc(446)] Passthrough is not supported, GL is disabled, ANGLE is 
+[0730/093048.290:ERROR:gpu_init.cc(446)] Passthrough is not supported, GL is disabled, ANGLE is 
+[0730/094401.134:WARNING:task_impl.cc(32)] No task runner for threadId 0
+[0804/135557.596:WARNING:task_impl.cc(32)] No task runner for threadId 0
+[0804/135859.531:ERROR:gpu_init.cc(446)] Passthrough is not supported, GL is disabled, ANGLE is 
+[0804/135936.912:WARNING:task_impl.cc(32)] No task runner for threadId 0
+[0804/163024.362:WARNING:task_impl.cc(32)] No task runner for threadId 0
+[0805/150953.686:ERROR:gpu_init.cc(446)] Passthrough is not supported, GL is disabled, ANGLE is 
+[0805/151054.750:WARNING:task_impl.cc(32)] No task runner for threadId 0
+[0805/173024.998:ERROR:gpu_init.cc(446)] Passthrough is not supported, GL is disabled, ANGLE is 
+[0805/173114.071:WARNING:task_impl.cc(32)] No task runner for threadId 0
+[0806/092458.450:ERROR:ssl_client_socket_impl.cc(997)] handshake failed; returned -1, SSL error code 1, net_error -101
+[0806/092458.713:ERROR:ssl_client_socket_impl.cc(997)] handshake failed; returned -1, SSL error code 1, net_error -101
+[0806/092458.713:ERROR:ssl_client_socket_impl.cc(997)] handshake failed; returned -1, SSL error code 1, net_error -101
+[0806/092458.907:ERROR:ssl_client_socket_impl.cc(997)] handshake failed; returned -1, SSL error code 1, net_error -101
+[0806/092458.910:ERROR:ssl_client_socket_impl.cc(997)] handshake failed; returned -1, SSL error code 1, net_error -101
+[0806/092459.650:ERROR:ssl_client_socket_impl.cc(997)] handshake failed; returned -1, SSL error code 1, net_error -101
+[0806/092500.670:ERROR:ssl_client_socket_impl.cc(997)] handshake failed; returned -1, SSL error code 1, net_error -101
+[0806/092500.890:ERROR:ssl_client_socket_impl.cc(997)] handshake failed; returned -1, SSL error code 1, net_error -101
+[0806/092507.999:ERROR:ssl_client_socket_impl.cc(997)] handshake failed; returned -1, SSL error code 1, net_error -101
+[0806/092508.196:ERROR:ssl_client_socket_impl.cc(997)] handshake failed; returned -1, SSL error code 1, net_error -101
+[0806/092508.246:ERROR:ssl_client_socket_impl.cc(997)] handshake failed; returned -1, SSL error code 1, net_error -101
+[0806/092508.431:ERROR:ssl_client_socket_impl.cc(997)] handshake failed; returned -1, SSL error code 1, net_error -101
+[0806/092509.206:ERROR:ssl_client_socket_impl.cc(997)] handshake failed; returned -1, SSL error code 1, net_error -101
+[0806/092509.390:ERROR:ssl_client_socket_impl.cc(997)] handshake failed; returned -1, SSL error code 1, net_error -101
+[0806/092542.791:ERROR:ssl_client_socket_impl.cc(997)] handshake failed; returned -1, SSL error code 1, net_error -101
+[0806/092542.979:ERROR:ssl_client_socket_impl.cc(997)] handshake failed; returned -1, SSL error code 1, net_error -101
+[0806/092545.301:ERROR:ssl_client_socket_impl.cc(997)] handshake failed; returned -1, SSL error code 1, net_error -101
+[0806/092545.476:ERROR:ssl_client_socket_impl.cc(997)] handshake failed; returned -1, SSL error code 1, net_error -101
+[0806/092545.574:ERROR:ssl_client_socket_impl.cc(997)] handshake failed; returned -1, SSL error code 1, net_error -101
+[0806/092545.754:ERROR:ssl_client_socket_impl.cc(997)] handshake failed; returned -1, SSL error code 1, net_error -101
+[0806/092556.922:ERROR:gpu_init.cc(446)] Passthrough is not supported, GL is disabled, ANGLE is 
+[0828/162323.263:WARNING:task_impl.cc(32)] No task runner for threadId 0
+[0831/170520.429:ERROR:gpu_init.cc(446)] Passthrough is not supported, GL is disabled, ANGLE is 
+[0831/172216.704:WARNING:task_impl.cc(32)] No task runner for threadId 0
+[0920/100920.353:ERROR:gpu_init.cc(446)] Passthrough is not supported, GL is disabled, ANGLE is 
+[0922/153136.213:WARNING:sqlite_persistent_store_backend_base.cc(165)] Failed to post task from LoadNelPoliciesAndNotifyInBackground@net/extras/sqlite/sqlite_persistent_reporting_and_nel_store.cc:1362 to client_task_runner_.
+[0922/153136.318:WARNING:task_impl.cc(32)] No task runner for threadId 0
+[1016/104814.877:WARNING:sqlite_persistent_store_backend_base.cc(165)] Failed to post task from LoadNelPoliciesAndNotifyInBackground@net/extras/sqlite/sqlite_persistent_reporting_and_nel_store.cc:1362 to client_task_runner_.
+[1016/104814.944:WARNING:task_impl.cc(32)] No task runner for threadId 0

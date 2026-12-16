@@ -38,6 +38,12 @@ Ignore.meta
 # Visual Studio cache directory
 .vs/
 
+# Rider
+.idea/
+
+# Agent scratch
+**/.workbuddy/
+
 # Gradle cache directory
 .gradle/
 
@@ -74,3 +80,17 @@ sysinfo.txt
 
 # Crashlytics generated file
 crashlytics-build.properties
+
+# Packed Addressables
+/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+
+# Temporary auto-generated Android Assets
+/[Aa]ssets/[Ss]treamingAssets/aa.meta
+/[Aa]ssets/[Ss]treamingAssets/aa/*
+
+# Xlua
+Gen/
+
+#自定义
+/[Aa]ssets/[Ss]treamingAssets/AssetBundles/*
+/[Aa]ssets/[Ss]treamingAssets/AssetBundles.meta
