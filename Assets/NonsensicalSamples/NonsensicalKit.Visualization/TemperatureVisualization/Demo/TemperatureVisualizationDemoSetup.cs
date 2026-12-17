@@ -144,9 +144,17 @@ namespace TemperatureVisualization.Demo
         private void EditorBindUi()
         {
             if (m_Controller == null)
+#if UNITY_2023_1_OR_NEWER
+                m_Controller = FindFirstObjectByType<TemperatureVisualizationController>();
+#else
                 m_Controller = FindObjectOfType<TemperatureVisualizationController>();
+#endif
             if (m_ControlPanel == null)
+#if UNITY_2023_1_OR_NEWER
+                m_ControlPanel = FindFirstObjectByType<TemperatureDemoControlPanel>();
+#else
                 m_ControlPanel = FindObjectOfType<TemperatureDemoControlPanel>();
+#endif
 
             if (m_Controller == null || m_ControlPanel == null)
             {
@@ -181,7 +189,11 @@ namespace TemperatureVisualization.Demo
 
         private void EditorEnsureEventSystem()
         {
+#if UNITY_2023_1_OR_NEWER
+            if (FindFirstObjectByType<EventSystem>() != null) return;
+#else
             if (FindObjectOfType<EventSystem>() != null) return;
+#endif
 
             var eventSystemGo = new GameObject("EventSystem");
             Undo.RegisterCreatedObjectUndo(eventSystemGo, "Create EventSystem");

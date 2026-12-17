@@ -400,7 +400,11 @@ public class ColorPickerPrefabBuilder : MonoBehaviour
         tmp.alignment = align;
         tmp.color = color;
         tmp.raycastTarget = false;
+#if UNITY_6000_0_OR_NEWER
+        tmp.textWrappingMode = TextWrappingModes.NoWrap;
+#else
         tmp.enableWordWrapping = false;
+#endif
         var rt = tmp.rectTransform;
         rt.anchorMin = rt.anchorMax = new Vector2(0, 1);
         rt.pivot = new Vector2(0, 1);

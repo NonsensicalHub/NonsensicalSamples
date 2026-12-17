@@ -33,7 +33,11 @@ namespace CineShot.Samples
 
         void Reset()
         {
+#if UNITY_2023_1_OR_NEWER
+            m_Player = FindFirstObjectByType<CineShotPlayer>();
+#else
             m_Player = FindObjectOfType<CineShotPlayer>();
+#endif
         }
 
         void Start()
@@ -281,7 +285,11 @@ namespace CineShot.Samples
             head.fontStyle = FontStyles.Bold;
             head.alignment = TextAlignmentOptions.Left;
             head.color = new Color(0.9f, 0.92f, 0.95f);
+#if UNITY_6000_0_OR_NEWER
+            head.textWrappingMode = TextWrappingModes.Normal;
+#else
             head.enableWordWrapping = true;
+#endif
             head.overflowMode = TextOverflowModes.Truncate;
             head.text = "点播";
             head.raycastTarget = false;
@@ -376,7 +384,11 @@ namespace CineShot.Samples
                 label.fontSize = 15;
                 label.alignment = TextAlignmentOptions.Left;
                 label.color = Color.white;
+#if UNITY_6000_0_OR_NEWER
+                label.textWrappingMode = TextWrappingModes.Normal;
+#else
                 label.enableWordWrapping = true;
+#endif
                 label.overflowMode = TextOverflowModes.Truncate;
                 label.raycastTarget = false;
                 label.text = clip.displayName;

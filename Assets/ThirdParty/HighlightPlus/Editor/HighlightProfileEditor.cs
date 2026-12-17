@@ -294,7 +294,11 @@ namespace HighlightPlus {
                 Event.current.commandName == "UndoRedoPerformed")) {
 
                 // Triggers profile reload on all Highlight Effect scripts
+#if UNITY_2023_1_OR_NEWER
+                HighlightEffect[] effects = FindObjectsByType<HighlightEffect>(FindObjectsSortMode.InstanceID);
+#else
                 HighlightEffect[] effects = FindObjectsOfType<HighlightEffect>();
+#endif
                 for (int t = 0; t < targets.Length; t++) {
                     HighlightProfile profile = (HighlightProfile)targets[t];
                     for (int k = 0; k < effects.Length; k++) {

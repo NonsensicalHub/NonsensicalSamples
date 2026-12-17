@@ -52,7 +52,11 @@ namespace HighlightPlus {
         public static HighlightManager instance {
             get {
                 if (_instance == null) {
+#if UNITY_2023_1_OR_NEWER
+                    _instance = FindFirstObjectByType<HighlightManager>();
+#else
                     _instance = FindObjectOfType<HighlightManager>();
+#endif
                 }
                 return _instance;
             }
@@ -347,7 +351,11 @@ namespace HighlightPlus {
         public static Camera GetCamera() {
             Camera raycastCamera = Camera.main;
             if (raycastCamera == null) {
+#if UNITY_2023_1_OR_NEWER
+                raycastCamera = FindFirstObjectByType<Camera>();
+#else
                 raycastCamera = FindObjectOfType<Camera>();
+#endif
             }
             return raycastCamera;
         }

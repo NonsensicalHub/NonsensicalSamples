@@ -21,7 +21,11 @@ namespace CineShot.Samples
         void Awake()
         {
             if (m_Director == null)
+#if UNITY_2023_1_OR_NEWER
+                m_Director = FindFirstObjectByType<PlayableDirector>();
+#else
                 m_Director = FindObjectOfType<PlayableDirector>();
+#endif
             if (m_Animator == null)
                 m_Animator = GetComponent<Animator>();
             m_Origin = transform.position;

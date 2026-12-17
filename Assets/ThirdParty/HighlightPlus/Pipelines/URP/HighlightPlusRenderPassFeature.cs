@@ -50,6 +50,9 @@ namespace HighlightPlus {
                 isVREnabled = UnityEngine.XR.XRSettings.enabled && Application.isPlaying;
             }
 
+#if UNITY_6000_0_OR_NEWER
+            [System.Obsolete]
+#endif
             public override void Configure(CommandBuffer cmd, RenderTextureDescriptor cameraTextureDescriptor) {
                 this.cameraTextureDescriptor = cameraTextureDescriptor;
 #if UNITY_2021_2_OR_NEWER
@@ -57,6 +60,9 @@ namespace HighlightPlus {
 #endif
             }
 
+#if UNITY_6000_0_OR_NEWER
+            [System.Obsolete]
+#endif
             public override void Execute(ScriptableRenderContext context, ref RenderingData renderingData) {
                 int count = HighlightEffect.effects.Count;
 		if (count == 0) return;

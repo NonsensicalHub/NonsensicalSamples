@@ -256,7 +256,11 @@ namespace NonsensicalKit.ScriptAnimation.Demo
 
         private void CacheLabels()
         {
+#if UNITY_2023_1_OR_NEWER
+            TextMesh[] all = FindObjectsByType<TextMesh>(FindObjectsInactive.Include, FindObjectsSortMode.InstanceID);
+#else
             TextMesh[] all = FindObjectsOfType<TextMesh>(true);
+#endif
             int count = 0;
             for (int i = 0; i < all.Length; i++)
             {
@@ -326,7 +330,11 @@ namespace NonsensicalKit.ScriptAnimation.Demo
 
         private static Font FindSceneFont()
         {
+#if UNITY_2023_1_OR_NEWER
+            TextMesh[] meshes = FindObjectsByType<TextMesh>(FindObjectsInactive.Include, FindObjectsSortMode.InstanceID);
+#else
             TextMesh[] meshes = FindObjectsOfType<TextMesh>(true);
+#endif
             for (int i = 0; i < meshes.Length; i++)
             {
                 if (meshes[i] != null && meshes[i].font != null)

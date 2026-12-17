@@ -55,7 +55,11 @@ namespace TemperatureVisualization.Demo
         {
             if (m_Controller == null)
             {
+#if UNITY_2023_1_OR_NEWER
+                m_Controller = FindFirstObjectByType<TemperatureVisualizationController>();
+#else
                 m_Controller = FindObjectOfType<TemperatureVisualizationController>();
+#endif
             }
 
             EnsureUiEventsBound();

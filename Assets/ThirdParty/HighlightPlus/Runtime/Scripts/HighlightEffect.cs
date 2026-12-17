@@ -1789,7 +1789,11 @@ namespace HighlightPlus {
         readonly List<Renderer> tempRR = new List<Renderer>();
 
         Renderer[] FindRenderersWithLayerInScene(LayerMask layer) {
+#if UNITY_2023_1_OR_NEWER
+            Renderer[] rr = FindObjectsByType<Renderer>(FindObjectsSortMode.InstanceID);
+#else
             Renderer[] rr = FindObjectsOfType<Renderer>();
+#endif
             tempRR.Clear();
             for (var i = 0; i < rr.Length; i++) {
                 Renderer r = rr[i];

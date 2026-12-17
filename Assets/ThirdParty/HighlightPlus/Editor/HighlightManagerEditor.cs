@@ -56,7 +56,11 @@ namespace HighlightPlus {
 
         [MenuItem("GameObject/Effects/Highlight Plus/Create Manager", false, 10)]
 		static void CreateManager (MenuCommand menuCommand) {
+#if UNITY_2023_1_OR_NEWER
+			HighlightManager manager = FindFirstObjectByType<HighlightManager>();
+#else
 			HighlightManager manager = FindObjectOfType<HighlightManager> ();
+#endif
 			if (manager == null) {
 				GameObject managerGO = new GameObject ("HighlightPlusManager");
 				manager = managerGO.AddComponent<HighlightManager> ();

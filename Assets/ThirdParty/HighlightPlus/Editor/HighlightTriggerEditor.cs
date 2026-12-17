@@ -83,7 +83,11 @@ namespace HighlightPlus {
                     EditorGUILayout.PropertyField(keepSelection);
                     if (EditorGUI.EndChangeCheck()) {
                         // Update all triggers
+#if UNITY_2023_1_OR_NEWER
+                        HighlightTrigger[] triggers = FindObjectsByType<HighlightTrigger>(FindObjectsSortMode.InstanceID);
+#else
                         HighlightTrigger[] triggers = FindObjectsOfType<HighlightTrigger>();
+#endif
                         foreach(HighlightTrigger t in triggers) {
                             if (t.keepSelection != keepSelection.boolValue) {
                                 t.keepSelection = keepSelection.boolValue;
