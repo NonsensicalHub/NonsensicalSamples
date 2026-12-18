@@ -334,8 +334,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\u9700\u8981\u5BFC\u5165 <color=#FF0000>WindowSizeResetTool</color> \u793A\u4F8B\\n\u9700\u8981\u5728
-    <color=#FF0000>NonsensicalSetting\u4E2D\u914D\u7F6EConfig Service</color> "
+  m_text: "\u9700\u8981\u5728 <color=#FF0000>NonsensicalSetting\u4E2D\u914D\u7F6EConfig
+    Service</color> "
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -1665,18 +1665,6 @@ PrefabInstance:
     - target: {fileID: 241498999864082769, guid: 36c06af4f2540b04eb51a23304cb129a, type: 3}
       propertyPath: m_Name
       value: Minmap
-      objectReference: {fileID: 0}
-    - target: {fileID: 241498999951358332, guid: 36c06af4f2540b04eb51a23304cb129a, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 241499000039522174, guid: 36c06af4f2540b04eb51a23304cb129a, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 241499001649050605, guid: 36c06af4f2540b04eb51a23304cb129a, type: 3}
-      propertyPath: m_IsActive
-      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1384600798752845475, guid: 36c06af4f2540b04eb51a23304cb129a, type: 3}
       propertyPath: m_endPoint

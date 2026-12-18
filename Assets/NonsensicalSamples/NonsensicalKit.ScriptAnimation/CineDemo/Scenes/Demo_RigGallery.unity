@@ -1322,7 +1322,7 @@ GameObject:
   - component: {fileID: 1091134569}
   - component: {fileID: 1091134568}
   m_Layer: 0
-  m_Name: "\u573A\u666F\u521D\u59CB\u5316"
+  m_Name: "\u573A\u666F\u5F02\u5E38\u65F6\u4F7F\u7528\u6B64\u521D\u59CB\u5316\u573A\u666F"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
