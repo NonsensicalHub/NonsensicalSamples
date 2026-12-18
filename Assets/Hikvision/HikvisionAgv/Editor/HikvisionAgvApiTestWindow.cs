@@ -99,7 +99,7 @@ namespace HikvisionAgv.Editor
         private double _playbackStartRealtime;
         private long _playbackOriginUnixMs;
 
-        [MenuItem("Tools/NonsensicalKit/Frame/海康/接口与孪生测试")]
+        [MenuItem("Tools/NonsensicalKit/Frame/海康/接口与孪生测试", false, NonsensicalKitMenu.Frame.HikvisionApiTest)]
         public static void Open()
         {
             var window = GetWindow<HikvisionAgvApiTestWindow>("海康接口测试");

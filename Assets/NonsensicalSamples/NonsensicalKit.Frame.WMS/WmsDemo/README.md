@@ -4,6 +4,7 @@
 
 | 路径 | 说明 |
 |------|------|
+| `Scenes/UIFrame.unity` | 仓储 UI 示例场景（引用本示例的 `示例`、`DataExample`、`JKFloatUIFollowPoint`） |
 | `Prefabs/RecordPlaybackControl.prefab` | 录制回放控制 UI，场景直接引用 |
 | `Prefabs/` 其他 | 楼层切换、盘点、货物信息等业务件 |
 | `Resources/` | 页面模板、设备管理/库存管理 UI、注视相机示例预制体等 |

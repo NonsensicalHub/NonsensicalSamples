@@ -9,15 +9,29 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c36bab7f124c263418bb3c37d86ca713, type: 3}
+  m_Script: {fileID: 11500000, guid: 2797a6d59fba8bc4ca2a7e584d4eeeb3, type: 3}
   m_Name: SampleTraining
   m_EditorClassIdentifier: 
-  ConfigData:
+  DagGraph:
     ConfigID: SampleTraining
-    SerializedNodes:
-    - NodeName: MainScene
-      AliasName: 
-      ChildCount: 1
-    - NodeName: InteractSubScene
-      AliasName: 
-      ChildCount: 0
+    GraphName: SampleTraining
+    defaultNodeId: MainScene
+    nodes:
+    - nodeId: MainScene
+      describe: 
+      position:
+        m_f1: 0
+        m_f2: 0
+      autoJumpEnabled: 0
+      autoJumpTargetNodeId: 
+      outputEdges:
+      - targetNodeId: InteractSubScene
+        isDefaultParent: 1
+    - nodeId: InteractSubScene
+      describe: 
+      position:
+        m_f1: 250
+        m_f2: 0
+      autoJumpEnabled: 0
+      autoJumpTargetNodeId: 
+      outputEdges: []

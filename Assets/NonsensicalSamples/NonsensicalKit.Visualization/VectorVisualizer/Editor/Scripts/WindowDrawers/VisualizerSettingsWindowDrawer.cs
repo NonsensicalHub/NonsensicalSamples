@@ -1,3 +1,4 @@
+using NonsensicalKit.Core;
 using UnityEditor;
 using UnityEngine;
 
@@ -13,7 +14,7 @@ namespace VectorVisualizer
             window.InitWindow(settings);
         }
 
-        [MenuItem("Tools/NonsensicalKit/Simulation/矢量可视化设置")]
+        [MenuItem("Tools/NonsensicalKit/Simulation/矢量可视化设置", false, NonsensicalKitMenu.Simulation.VectorVisualizer)]
         public static void CreateDefaultWindow()
         {
             var window = GetWindow<VisualizerSettingsWindowDrawer>(true, "Vector Visualizer Settings");

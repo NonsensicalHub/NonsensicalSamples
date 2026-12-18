@@ -1,5 +1,6 @@
 #if UNITY_EDITOR
 using HikvisionAgv;
+using NonsensicalKit.Core;
 using NonsensicalKit.ScriptAnimation;
 using UnityEditor;
 using UnityEngine;
@@ -33,14 +34,14 @@ namespace HikvisionAgv.Editor
             SceneView.duringSceneGui += OnSceneGui;
         }
 
-        [MenuItem(MenuPath, false, 200)]
+        [MenuItem(MenuPath, false, NonsensicalKitMenu.Frame.HikvisionClampGizmo)]
         static void ToggleMenu()
         {
             Visible = !Visible;
             Menu.SetChecked(MenuPath, Visible);
         }
 
-        [MenuItem(MenuPath, true)]
+        [MenuItem(MenuPath, true, NonsensicalKitMenu.Frame.HikvisionClampGizmo)]
         static bool ToggleMenuValidate()
         {
             Menu.SetChecked(MenuPath, Visible);

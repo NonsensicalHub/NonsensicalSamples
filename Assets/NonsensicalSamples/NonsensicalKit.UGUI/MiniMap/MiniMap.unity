@@ -332,8 +332,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: "\u9700\u8981\u5BFC\u5165 <color=#FF0000>WindowSizeResetTool</color> \u793A\u4F8B"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 697d3611eb6fdff4eb99f8d4a775cb5c, type: 2}
-  m_sharedMaterial: {fileID: -5963540817906001490, guid: 697d3611eb6fdff4eb99f8d4a775cb5c, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1328,8 +1328,8 @@ MonoBehaviour:
     move accordingly. Map mapping logic is located on the \"\u5730\u56FE\u6807\u8BB0\u70B9\"
     node."
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 6aeca6d5d4476354c9af5dc554e81c5c, type: 2}
-  m_sharedMaterial: {fileID: 4987916306978578097, guid: 6aeca6d5d4476354c9af5dc554e81c5c, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []

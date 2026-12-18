@@ -1,5 +1,6 @@
 #if UNITY_EDITOR
 using System.IO;
+using NonsensicalKit.Core;
 using TMPro;
 using UnityEditor;
 using UnityEditor.SceneManagement;
@@ -22,7 +23,7 @@ public static class FrameWindowExampleSceneBuilder
     private const string WindowShellPath = "Assets/FrameSample/WmsDemo/Resources/设备管理/Window/Window.prefab";
     private const string WindowName = "DemoWindow";
 
-    [MenuItem("Tools/NonsensicalKit/Frame/编辑/生成窗口示例场景")]
+    [MenuItem("Tools/NonsensicalKit/Frame/编辑/生成窗口示例场景", false, NonsensicalKitMenu.Frame.EditWindowExample)]
     public static void Build()
     {
         EnsureFolder("Assets/FrameSample/Scenes");
