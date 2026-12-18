@@ -13,4 +13,5 @@ MonoBehaviour:
   m_Name: NonsensicalSetting
   m_EditorClassIdentifier: 
   m_runningLogger: DefaultLog
-  m_runningServices: []
+  m_runningServices:
+  - ConfigService

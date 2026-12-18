@@ -175,7 +175,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 10303, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 2100000, guid: 7f775fa484ccd3e478c1dc02f065fe89, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -215,7 +215,7 @@ GameObject:
   m_Component:
   - component: {fileID: 326849087}
   - component: {fileID: 326849088}
-  - component: {fileID: 326849089}
+  - component: {fileID: 326849090}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -231,7 +231,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 326849086}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0.407, z: 0}
+  m_LocalPosition: {x: 1.45, y: 0.407, z: 1.38}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -259,7 +259,7 @@ MonoBehaviour:
     m_Type: Player
     m_BaseColor: {r: 0.0603773, g: 1, b: 0.15151231, a: 1}
     m_FollowTarget: {fileID: 326849087}
---- !u!114 &326849089
+--- !u!114 &326849090
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -268,10 +268,14 @@ MonoBehaviour:
   m_GameObject: {fileID: 326849086}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 30461f5713593964e85696425884ce92, type: 3}
+  m_Script: {fileID: 11500000, guid: f0e521fdaf243b343b72f620b4dc8c94, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_speed: 15
+  m_target: {fileID: 0}
+  m_camera: {fileID: 1925958711}
+  m_moveSpeed: 20
+  m_arriveDistance: 0.05
+  m_ignoreClickOverUI: 1
 --- !u!1 &411044044
 GameObject:
   m_ObjectHideFlags: 0
@@ -307,8 +311,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 1}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -340, y: -188.24}
-  m_SizeDelta: {x: 651.8529, y: 94.48889}
+  m_AnchoredPosition: {x: -326.83826, y: -214.53845}
+  m_SizeDelta: {x: 625.5294, y: 147.0858}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &411044046
 MonoBehaviour:
@@ -324,16 +328,17 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
+  m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\u9700\u8981\u5BFC\u5165 <color=#FF0000>WindowSizeResetTool</color> \u793A\u4F8B"
+  m_text: "\u9700\u8981\u5BFC\u5165 <color=#FF0000>WindowSizeResetTool</color> \u793A\u4F8B\\n\u9700\u8981\u5728
+    <color=#FF0000>NonsensicalSetting\u4E2D\u914D\u7F6EConfig Service</color> "
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 697d3611eb6fdff4eb99f8d4a775cb5c, type: 2}
-  m_sharedMaterial: {fileID: -5963540817906001490, guid: 697d3611eb6fdff4eb99f8d4a775cb5c, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -364,7 +369,7 @@ MonoBehaviour:
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 2
+  m_HorizontalAlignment: 1
   m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
@@ -540,7 +545,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 7f775fa484ccd3e478c1dc02f065fe89, type: 2}
+  - {fileID: 2100000, guid: 088e3d03bf44bcc4587a4668dc927e8f, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -638,7 +643,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 10303, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -721,7 +726,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 10303, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 2100000, guid: 7f775fa484ccd3e478c1dc02f065fe89, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -804,7 +809,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 10303, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -937,7 +942,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 10303, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 2100000, guid: b89721df1159b174595b9b4d9edbbf84, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -1045,6 +1050,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1867014249}
   - component: {fileID: 1867014248}
+  - component: {fileID: 1867014250}
   m_Layer: 0
   m_Name: Directional Light
   m_TagString: Untagged
@@ -1129,6 +1135,26 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 1
   m_LocalEulerAnglesHint: {x: 50, y: -30, z: 0}
+--- !u!114 &1867014250
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1867014247}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Version: 1
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_LightLayerMask: 1
+  m_CustomShadowLayers: 0
+  m_ShadowLayerMask: 1
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
 --- !u!1 &1925958709
 GameObject:
   m_ObjectHideFlags: 0
@@ -1265,7 +1291,7 @@ MonoBehaviour:
     m_Type: Point
     m_BaseColor: {r: 1, g: 1, b: 1, a: 1}
     m_FollowTarget: {fileID: 1982833521}
-  m_iconItem: {fileID: 0}
+  m_iconItem: {fileID: -1202072599994441556, guid: 4f8fd4896d3ea514aa6a648fafe5fe05, type: 3}
 --- !u!1 &2010335319
 GameObject:
   m_ObjectHideFlags: 0
@@ -1318,7 +1344,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
+  m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
@@ -1328,8 +1354,8 @@ MonoBehaviour:
     move accordingly. Map mapping logic is located on the \"\u5730\u56FE\u6807\u8BB0\u70B9\"
     node."
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 6aeca6d5d4476354c9af5dc554e81c5c, type: 2}
-  m_sharedMaterial: {fileID: 4987916306978578097, guid: 6aeca6d5d4476354c9af5dc554e81c5c, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1479,7 +1505,7 @@ Canvas:
   m_OverrideSorting: 0
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
-  m_VertexColorAlwaysGammaSpace: 0
+  m_VertexColorAlwaysGammaSpace: 1
   m_AdditionalShaderChannelsFlag: 25
   m_SortingLayerID: 0
   m_SortingOrder: 0
@@ -1639,6 +1665,18 @@ PrefabInstance:
     - target: {fileID: 241498999864082769, guid: 36c06af4f2540b04eb51a23304cb129a, type: 3}
       propertyPath: m_Name
       value: Minmap
+      objectReference: {fileID: 0}
+    - target: {fileID: 241498999951358332, guid: 36c06af4f2540b04eb51a23304cb129a, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 241499000039522174, guid: 36c06af4f2540b04eb51a23304cb129a, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 241499001649050605, guid: 36c06af4f2540b04eb51a23304cb129a, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1384600798752845475, guid: 36c06af4f2540b04eb51a23304cb129a, type: 3}
       propertyPath: m_endPoint
