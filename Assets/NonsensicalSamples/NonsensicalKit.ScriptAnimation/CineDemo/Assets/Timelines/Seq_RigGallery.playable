@@ -16,7 +16,7 @@ MonoBehaviour:
   overrides:
     mask: 73
     rigParams:
-      A: {x: -0.9, y: 0.05, z: -3.6}
+      A: {x: -0.9, y: 1.7797005, z: -3.6}
       B: {x: 0, y: 0, z: 0}
       C: {x: 0, y: 0, z: 0}
       P0: 0
@@ -43,7 +43,7 @@ MonoBehaviour:
     easeIn: {fileID: 0}
     easeOut: {fileID: 0}
     priority: 0
-    lookAtOffset: {x: 0, y: 1.55, z: 0}
+    lookAtOffset: {x: 0.34326172, y: 0.8015137, z: -0.009109497}
     followOffset: {x: 0, y: 0, z: 0}
     handheld:
       enabled: 0
@@ -93,14 +93,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   shot: {fileID: 11400000, guid: 64ea09ead008a074c912c18f7895a0af, type: 2}
   overrides:
-    mask: 1
+    mask: 65
     rigParams:
-      A: {x: 0, y: 0.9, z: 1.0922554}
+      A: {x: 0, y: -0.4016807, z: 1.0922554}
       B: {x: 0, y: 3.2, z: -2}
       C: {x: 0, y: 0, z: 0}
       P0: 0.061732054
-      P1: 0
-      P2: 4.867324
+      P1: 0.034255028
+      P2: 5.1641984
       P3: 0
       I0: 1
       I1: 0
@@ -122,7 +122,7 @@ MonoBehaviour:
     easeIn: {fileID: 0}
     easeOut: {fileID: 0}
     priority: 0
-    lookAtOffset: {x: 0, y: 0, z: 0}
+    lookAtOffset: {x: 0.001953125, y: 0.6637027, z: -0.02283635}
     followOffset: {x: 0, y: 0, z: 0}
     handheld:
       enabled: 0
@@ -174,7 +174,7 @@ MonoBehaviour:
   overrides:
     mask: 73
     rigParams:
-      A: {x: -0.9, y: 0.05, z: -3.6}
+      A: {x: -0.9, y: 2.0269945, z: -3.6}
       B: {x: 0, y: 0, z: 0}
       C: {x: 0, y: 0, z: 0}
       P0: 0
@@ -201,7 +201,7 @@ MonoBehaviour:
     easeIn: {fileID: 0}
     easeOut: {fileID: 0}
     priority: 0
-    lookAtOffset: {x: 0, y: 1.55, z: 0}
+    lookAtOffset: {x: 0.33740234, y: 0.81274414, z: -0.033920288}
     followOffset: {x: 0, y: 0, z: 0}
     handheld:
       enabled: 0
@@ -280,7 +280,7 @@ MonoBehaviour:
     easeIn: {fileID: 0}
     easeOut: {fileID: 0}
     priority: 0
-    lookAtOffset: {x: 0, y: 1.55, z: 0}
+    lookAtOffset: {x: 0.35498047, y: 0.8540039, z: 0.09448242}
     followOffset: {x: 0, y: 0, z: 0}
     handheld:
       enabled: 0
@@ -332,7 +332,7 @@ MonoBehaviour:
   overrides:
     mask: 77
     rigParams:
-      A: {x: 2.3, y: 0.35, z: -2.6}
+      A: {x: 2.3, y: 2.6980553, z: -2.6}
       B: {x: 0, y: 0, z: 0}
       C: {x: 0, y: 0, z: 0}
       P0: 0
@@ -359,7 +359,7 @@ MonoBehaviour:
     easeIn: {fileID: 0}
     easeOut: {fileID: 0}
     priority: 0
-    lookAtOffset: {x: 0, y: 1.55, z: 0}
+    lookAtOffset: {x: 0.070617676, y: 0.88964844, z: -0.45458984}
     followOffset: {x: 0, y: 0, z: 0}
     handheld:
       enabled: 0
@@ -411,7 +411,7 @@ MonoBehaviour:
   overrides:
     mask: 77
     rigParams:
-      A: {x: 2.1, y: 0.85, z: -4.7}
+      A: {x: 1.4081945, y: 1.4345239, z: -3.7952585}
       B: {x: 0, y: 0, z: 0}
       C: {x: 0, y: 0, z: 0}
       P0: 0
@@ -438,7 +438,7 @@ MonoBehaviour:
     easeIn: {fileID: 0}
     easeOut: {fileID: 0}
     priority: 0
-    lookAtOffset: {x: 0, y: 1.55, z: 0}
+    lookAtOffset: {x: 0.25146484, y: 0.75720215, z: -0.0770874}
     followOffset: {x: 0, y: 0, z: 0}
     handheld:
       enabled: 0
@@ -490,7 +490,7 @@ MonoBehaviour:
   overrides:
     mask: 201
     rigParams:
-      A: {x: -0.9, y: 0.05, z: -3.6}
+      A: {x: -0.9, y: 1.935002, z: -3.6}
       B: {x: 0, y: 0, z: 0}
       C: {x: 0, y: 0, z: 0}
       P0: 0
@@ -517,7 +517,7 @@ MonoBehaviour:
     easeIn: {fileID: 0}
     easeOut: {fileID: 0}
     priority: 0
-    lookAtOffset: {x: 0, y: 1.55, z: 0}
+    lookAtOffset: {x: 0.36279297, y: 0.7558594, z: -0.047058105}
     followOffset: {x: 0, y: 0, z: 0}
     handheld:
       enabled: 1
@@ -567,15 +567,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   shot: {fileID: 11400000, guid: 3f424620a8714d543977e15a0c8368a8, type: 2}
   overrides:
-    mask: 0
+    mask: 65
     rigParams:
-      A: {x: 0, y: 0, z: 0}
+      A: {x: 34, y: 0, z: 0}
       B: {x: 0, y: 0, z: 0}
       C: {x: 0, y: 0, z: 0}
-      P0: 0
-      P1: 0
-      P2: 0
-      P3: 0
+      P0: 6
+      P1: 2.4
+      P2: 1.3106551
+      P3: 1
       I0: 0
       I1: 0
     compositionOffset: {x: 0, y: 0, z: 0}
@@ -596,7 +596,7 @@ MonoBehaviour:
     easeIn: {fileID: 0}
     easeOut: {fileID: 0}
     priority: 0
-    lookAtOffset: {x: 0, y: 0, z: 0}
+    lookAtOffset: {x: 0.00048828125, y: 0.6554102, z: -0.027512524}
     followOffset: {x: 0, y: 0, z: 0}
     handheld:
       enabled: 0
@@ -648,7 +648,7 @@ MonoBehaviour:
   overrides:
     mask: 73
     rigParams:
-      A: {x: -0.9, y: 0.05, z: -3.6}
+      A: {x: -0.9, y: 1.7483118, z: -3.6}
       B: {x: 0, y: 0, z: 0}
       C: {x: 0, y: 0, z: 0}
       P0: 0
@@ -675,7 +675,7 @@ MonoBehaviour:
     easeIn: {fileID: 0}
     easeOut: {fileID: 0}
     priority: 0
-    lookAtOffset: {x: 0, y: 1.55, z: 0}
+    lookAtOffset: {x: 0.27539062, y: 0.6809082, z: -0.09075928}
     followOffset: {x: 0, y: 0, z: 0}
     handheld:
       enabled: 0
@@ -725,15 +725,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   shot: {fileID: 11400000, guid: bab326a0cfd56cb4c8280765bbd601a3, type: 2}
   overrides:
-    mask: 1
+    mask: 65
     rigParams:
       A: {x: 40, y: 0, z: 0}
       B: {x: 0, y: 0, z: 0}
       C: {x: 0, y: 0, z: 0}
-      P0: 202.51
+      P0: -157.49
       P1: 24
       P2: 4
-      P3: 1.2
+      P3: 0.90858173
       I0: 0
       I1: 0
     compositionOffset: {x: 0, y: 0, z: 0}
@@ -754,7 +754,7 @@ MonoBehaviour:
     easeIn: {fileID: 0}
     easeOut: {fileID: 0}
     priority: 0
-    lookAtOffset: {x: 0, y: 0, z: 0}
+    lookAtOffset: {x: -0.009170532, y: 0.65999556, z: 0}
     followOffset: {x: 0, y: 0, z: 0}
     handheld:
       enabled: 0
@@ -806,7 +806,7 @@ MonoBehaviour:
   overrides:
     mask: 73
     rigParams:
-      A: {x: -0.9, y: 0.05, z: -3.6}
+      A: {x: -0.9, y: 1.6202917, z: -3.6}
       B: {x: 0, y: 0, z: 0}
       C: {x: 0, y: 0, z: 0}
       P0: 0
@@ -833,7 +833,7 @@ MonoBehaviour:
     easeIn: {fileID: 0}
     easeOut: {fileID: 0}
     priority: 0
-    lookAtOffset: {x: 0, y: 1.55, z: 0}
+    lookAtOffset: {x: 0.30078125, y: 0.6234131, z: -0.043640137}
     followOffset: {x: 0, y: 0, z: 0}
     handheld:
       enabled: 0
@@ -885,7 +885,7 @@ MonoBehaviour:
   overrides:
     mask: 77
     rigParams:
-      A: {x: -0.35, y: 0.02, z: -2.05}
+      A: {x: -0.35, y: 1.3087816, z: -2.05}
       B: {x: 0, y: 0, z: 0}
       C: {x: 0, y: 0, z: 0}
       P0: 0
@@ -912,7 +912,7 @@ MonoBehaviour:
     easeIn: {fileID: 0}
     easeOut: {fileID: 0}
     priority: 0
-    lookAtOffset: {x: 0, y: 1.55, z: 0}
+    lookAtOffset: {x: 0.27246094, y: 0.6904297, z: -0.09033203}
     followOffset: {x: 0, y: 0, z: 0}
     handheld:
       enabled: 0
@@ -991,7 +991,7 @@ MonoBehaviour:
     easeIn: {fileID: 0}
     easeOut: {fileID: 0}
     priority: 0
-    lookAtOffset: {x: 0.6796875, y: 1.8271484, z: 1.2246399}
+    lookAtOffset: {x: -0.0014648438, y: 0.7626953, z: -0.10961914}
     followOffset: {x: 0, y: 0, z: 0}
     handheld:
       enabled: 0
@@ -1043,7 +1043,7 @@ MonoBehaviour:
   overrides:
     mask: 249
     rigParams:
-      A: {x: 0, y: 1.5499365, z: -1.4321733}
+      A: {x: 0, y: 0.64609385, z: -1.8173232}
       B: {x: 0, y: 0, z: 0}
       C: {x: 0, y: 0, z: 0}
       P0: 0
@@ -1070,7 +1070,7 @@ MonoBehaviour:
     easeIn: {fileID: 0}
     easeOut: {fileID: 0}
     priority: 0
-    lookAtOffset: {x: -0.014160156, y: 2.3759766, z: 2.2404785}
+    lookAtOffset: {x: 0.25732422, y: 0.59155273, z: -0.006919861}
     followOffset: {x: 0, y: 0, z: 0}
     handheld:
       enabled: 0
@@ -1149,7 +1149,7 @@ MonoBehaviour:
     easeIn: {fileID: 0}
     easeOut: {fileID: 0}
     priority: 0
-    lookAtOffset: {x: 0, y: 1.55, z: 0}
+    lookAtOffset: {x: 0.03173828, y: 0.6840668, z: -0.059814453}
     followOffset: {x: 0, y: 0, z: 0}
     handheld:
       enabled: 0
@@ -1201,7 +1201,7 @@ MonoBehaviour:
   overrides:
     mask: 75
     rigParams:
-      A: {x: -0.9, y: 0.05, z: -3.6}
+      A: {x: -0.93148255, y: 0.7276113, z: -3.4911141}
       B: {x: 0, y: 0, z: 0}
       C: {x: 0, y: 0, z: 0}
       P0: 0
@@ -1228,7 +1228,7 @@ MonoBehaviour:
     easeIn: {fileID: 0}
     easeOut: {fileID: 0}
     priority: 0
-    lookAtOffset: {x: -0.05, y: 1.12, z: 0}
+    lookAtOffset: {x: 0.19140625, y: 0.6767578, z: 0.0049591064}
     followOffset: {x: 0, y: 0, z: 0}
     handheld:
       enabled: 0
@@ -1284,7 +1284,7 @@ MonoBehaviour:
       B: {x: 0, y: 0, z: 0}
       C: {x: 0, y: 0, z: 0}
       P0: 0.16826972
-      P1: 1.5713426
+      P1: 0.63306546
       P2: 0
       P3: 0
       I0: 1
@@ -1386,7 +1386,7 @@ MonoBehaviour:
     easeIn: {fileID: 0}
     easeOut: {fileID: 0}
     priority: 0
-    lookAtOffset: {x: 0, y: 1.55, z: 0}
+    lookAtOffset: {x: -0.11694336, y: 0.6369629, z: -0.10229492}
     followOffset: {x: 0, y: 0, z: 0}
     handheld:
       enabled: 0
@@ -1465,7 +1465,7 @@ MonoBehaviour:
     easeIn: {fileID: 0}
     easeOut: {fileID: 0}
     priority: 0
-    lookAtOffset: {x: 0, y: 1.55, z: 0}
+    lookAtOffset: {x: 0.1875, y: 0.91552734, z: 0.103515625}
     followOffset: {x: 0, y: 0, z: 0}
     handheld:
       enabled: 0
@@ -1517,7 +1517,7 @@ MonoBehaviour:
   overrides:
     mask: 109
     rigParams:
-      A: {x: 2.3, y: 0.35, z: -2.6}
+      A: {x: 2.3, y: 2.1963973, z: -2.6}
       B: {x: 0, y: 0, z: 0}
       C: {x: 0, y: 0, z: 0}
       P0: 0
@@ -1544,7 +1544,7 @@ MonoBehaviour:
     easeIn: {fileID: 0}
     easeOut: {fileID: 0}
     priority: 8
-    lookAtOffset: {x: 0, y: 1.55, z: 0}
+    lookAtOffset: {x: -0.05883789, y: 0.7949219, z: -0.31591797}
     followOffset: {x: 0, y: 0, z: 0}
     handheld:
       enabled: 0
@@ -1594,16 +1594,16 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   shot: {fileID: 11400000, guid: 64ea09ead008a074c912c18f7895a0af, type: 2}
   overrides:
-    mask: 72
+    mask: 73
     rigParams:
-      A: {x: 0, y: 0, z: 0}
-      B: {x: 0, y: 0, z: 0}
+      A: {x: 0.45845938, y: -0.5187141, z: 0}
+      B: {x: 0, y: 3.2, z: -2}
       C: {x: 0, y: 0, z: 0}
-      P0: 0
+      P0: 3
       P1: 0
       P2: 0
       P3: 0
-      I0: 0
+      I0: 1
       I1: 0
     compositionOffset: {x: 0, y: 0, z: 0}
     fov: 40
@@ -1623,7 +1623,7 @@ MonoBehaviour:
     easeIn: {fileID: 0}
     easeOut: {fileID: 0}
     priority: 0
-    lookAtOffset: {x: 0, y: 1.55, z: 0}
+    lookAtOffset: {x: 0.13500977, y: 0.6772461, z: 0.19873047}
     followOffset: {x: 0, y: 0, z: 0}
     handheld:
       enabled: 0
@@ -1673,9 +1673,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   shot: {fileID: 11400000, guid: 0b3f8a9e236542f43894af5939e81961, type: 2}
   overrides:
-    mask: 0
+    mask: 65
     rigParams:
-      A: {x: 0, y: 0, z: 0}
+      A: {x: 0, y: 0.7335589, z: -3.5}
       B: {x: 0, y: 0, z: 0}
       C: {x: 0, y: 0, z: 0}
       P0: 0
@@ -1702,7 +1702,7 @@ MonoBehaviour:
     easeIn: {fileID: 0}
     easeOut: {fileID: 0}
     priority: 0
-    lookAtOffset: {x: 0, y: 0, z: 0}
+    lookAtOffset: {x: -0.14232183, y: 0.6896212, z: -0.06694585}
     followOffset: {x: 0, y: 0, z: 0}
     handheld:
       enabled: 0
@@ -1752,15 +1752,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   shot: {fileID: 11400000, guid: 3f424620a8714d543977e15a0c8368a8, type: 2}
   overrides:
-    mask: 72
+    mask: 73
     rigParams:
-      A: {x: 0, y: 0, z: 0}
+      A: {x: 34, y: 0, z: 0}
       B: {x: 0, y: 0, z: 0}
       C: {x: 0, y: 0, z: 0}
-      P0: 0
-      P1: 0
-      P2: 0
-      P3: 0
+      P0: 6
+      P1: 2.4
+      P2: 0.7991619
+      P3: 1
       I0: 0
       I1: 0
     compositionOffset: {x: 0, y: 0, z: 0}
@@ -1781,7 +1781,7 @@ MonoBehaviour:
     easeIn: {fileID: 0}
     easeOut: {fileID: 0}
     priority: 0
-    lookAtOffset: {x: 0, y: 1.55, z: 0}
+    lookAtOffset: {x: 0.3017578, y: 0.65527344, z: 0.122924805}
     followOffset: {x: 0, y: 0, z: 0}
     handheld:
       enabled: 0
@@ -1934,7 +1934,7 @@ MonoBehaviour:
   overrides:
     mask: 73
     rigParams:
-      A: {x: -0.9, y: 0.05, z: -3.6}
+      A: {x: -0.9, y: 1.5522903, z: -3.6}
       B: {x: 0, y: 0, z: 0}
       C: {x: 0, y: 0, z: 0}
       P0: 0
@@ -1961,7 +1961,7 @@ MonoBehaviour:
     easeIn: {fileID: 0}
     easeOut: {fileID: 0}
     priority: 0
-    lookAtOffset: {x: 0, y: 1.55, z: 0}
+    lookAtOffset: {x: 0.27197266, y: 0.70947266, z: -0.049621582}
     followOffset: {x: 0, y: 0, z: 0}
     handheld:
       enabled: 0
@@ -2013,7 +2013,7 @@ MonoBehaviour:
   overrides:
     mask: 73
     rigParams:
-      A: {x: -0.9, y: 0.05, z: -3.6}
+      A: {x: -0.9, y: 1.5304573, z: -3.6}
       B: {x: 0, y: 0, z: 0}
       C: {x: 0, y: 0, z: 0}
       P0: 0
@@ -2040,7 +2040,7 @@ MonoBehaviour:
     easeIn: {fileID: 0}
     easeOut: {fileID: 0}
     priority: 0
-    lookAtOffset: {x: 0, y: 1.55, z: 0}
+    lookAtOffset: {x: -0.0009765625, y: 0.6070901, z: -0.05287405}
     followOffset: {x: 0, y: 0, z: 0}
     handheld:
       enabled: 0
@@ -2090,9 +2090,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   shot: {fileID: 11400000, guid: 0b3f8a9e236542f43894af5939e81961, type: 2}
   overrides:
-    mask: 72
+    mask: 73
     rigParams:
-      A: {x: 0, y: 0, z: 0}
+      A: {x: 0, y: 0.7876544, z: -3.5}
       B: {x: 0, y: 0, z: 0}
       C: {x: 0, y: 0, z: 0}
       P0: 0
@@ -2119,7 +2119,7 @@ MonoBehaviour:
     easeIn: {fileID: 0}
     easeOut: {fileID: 0}
     priority: 0
-    lookAtOffset: {x: 0, y: 1.55, z: 0}
+    lookAtOffset: {x: 0.20800781, y: 0.73706055, z: 0.20996094}
     followOffset: {x: 0, y: 0, z: 0}
     handheld:
       enabled: 0
@@ -2171,7 +2171,7 @@ MonoBehaviour:
   overrides:
     mask: 73
     rigParams:
-      A: {x: -0.9, y: 0.05, z: -3.6}
+      A: {x: -0.9, y: 2.3409846, z: -3.6}
       B: {x: 0, y: 0, z: 0}
       C: {x: 0, y: 0, z: 0}
       P0: 0
@@ -2198,7 +2198,7 @@ MonoBehaviour:
     easeIn: {fileID: 0}
     easeOut: {fileID: 0}
     priority: 0
-    lookAtOffset: {x: 0, y: 1.55, z: 0}
+    lookAtOffset: {x: 0.35107422, y: 0.80615234, z: -0.12060547}
     followOffset: {x: 0, y: 0, z: 0}
     handheld:
       enabled: 0
@@ -2250,7 +2250,7 @@ MonoBehaviour:
   overrides:
     mask: 333
     rigParams:
-      A: {x: 2.3, y: 0.35, z: -2.6}
+      A: {x: 2.3, y: 2.8828976, z: -2.6}
       B: {x: 0, y: 0, z: 0}
       C: {x: 0, y: 0, z: 0}
       P0: 0
@@ -2277,7 +2277,7 @@ MonoBehaviour:
     easeIn: {fileID: 0}
     easeOut: {fileID: 0}
     priority: 0
-    lookAtOffset: {x: 0, y: 1.55, z: 0}
+    lookAtOffset: {x: 0.46, y: 1.0800781, z: 0.040161133}
     followOffset: {x: 0, y: 0, z: 0}
     handheld:
       enabled: 0
@@ -2304,7 +2304,7 @@ MonoBehaviour:
     defaultValue: {fileID: 0}
   blendMode: 2
   blendDuration: 1.12
-  matchHoldDuration: 0
+  matchHoldDuration: 2.02
   easeIn: {fileID: 0}
   easeOut: {fileID: 0}
   spline: {fileID: 0}
@@ -2329,7 +2329,7 @@ MonoBehaviour:
   overrides:
     mask: 73
     rigParams:
-      A: {x: -0.9, y: 0.05, z: -3.6}
+      A: {x: -0.9, y: 1.5296714, z: -3.6}
       B: {x: 0, y: 0, z: 0}
       C: {x: 0, y: 0, z: 0}
       P0: 0
@@ -2356,7 +2356,7 @@ MonoBehaviour:
     easeIn: {fileID: 0}
     easeOut: {fileID: 0}
     priority: 0
-    lookAtOffset: {x: 0, y: 1.55, z: 0}
+    lookAtOffset: {x: 0.37353516, y: 0.7331543, z: -0.047348022}
     followOffset: {x: 0, y: 0, z: 0}
     handheld:
       enabled: 0
@@ -3140,7 +3140,25 @@ MonoBehaviour:
       m_RotationOrder: 4
     m_MixOutCurve:
       serializedVersion: 2
-      m_Curve: []
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
@@ -3167,7 +3185,25 @@ MonoBehaviour:
     m_BlendOutDuration: -1
     m_MixInCurve:
       serializedVersion: 2
-      m_Curve: []
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
@@ -3242,7 +3278,25 @@ MonoBehaviour:
       m_RotationOrder: 4
     m_MixOutCurve:
       serializedVersion: 2
-      m_Curve: []
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
@@ -3269,7 +3323,25 @@ MonoBehaviour:
     m_BlendOutDuration: -1
     m_MixInCurve:
       serializedVersion: 2
-      m_Curve: []
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
@@ -3689,7 +3761,25 @@ MonoBehaviour:
       m_RotationOrder: 4
     m_MixOutCurve:
       serializedVersion: 2
-      m_Curve: []
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
@@ -3716,7 +3806,25 @@ MonoBehaviour:
     m_BlendOutDuration: -1
     m_MixInCurve:
       serializedVersion: 2
-      m_Curve: []
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
@@ -3791,7 +3899,25 @@ MonoBehaviour:
       m_RotationOrder: 4
     m_MixOutCurve:
       serializedVersion: 2
-      m_Curve: []
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
@@ -3818,7 +3944,25 @@ MonoBehaviour:
     m_BlendOutDuration: -1
     m_MixInCurve:
       serializedVersion: 2
-      m_Curve: []
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
@@ -3893,7 +4037,25 @@ MonoBehaviour:
       m_RotationOrder: 4
     m_MixOutCurve:
       serializedVersion: 2
-      m_Curve: []
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
@@ -3920,7 +4082,25 @@ MonoBehaviour:
     m_BlendOutDuration: -1
     m_MixInCurve:
       serializedVersion: 2
-      m_Curve: []
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
@@ -4666,7 +4846,7 @@ MonoBehaviour:
   overrides:
     mask: 73
     rigParams:
-      A: {x: -0.9, y: 0.05, z: -3.6}
+      A: {x: -0.9, y: 2.3887303, z: -3.6}
       B: {x: 0, y: 0, z: 0}
       C: {x: 0, y: 0, z: 0}
       P0: 0
@@ -4693,7 +4873,7 @@ MonoBehaviour:
     easeIn: {fileID: 0}
     easeOut: {fileID: 0}
     priority: 0
-    lookAtOffset: {x: 0, y: 1.55, z: 0}
+    lookAtOffset: {x: 0.39990234, y: 1.0541992, z: -0.28320312}
     followOffset: {x: 0, y: 0, z: 0}
     handheld:
       enabled: 0
@@ -4743,15 +4923,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   shot: {fileID: 11400000, guid: bab326a0cfd56cb4c8280765bbd601a3, type: 2}
   overrides:
-    mask: 72
+    mask: 73
     rigParams:
-      A: {x: 0, y: 0, z: 0}
+      A: {x: 40, y: 0, z: 0}
       B: {x: 0, y: 0, z: 0}
       C: {x: 0, y: 0, z: 0}
-      P0: 0
-      P1: 0
-      P2: 0
-      P3: 0
+      P0: 45.000004
+      P1: 24
+      P2: 4
+      P3: 0.67453766
       I0: 0
       I1: 0
     compositionOffset: {x: 0, y: 0, z: 0}
@@ -4772,7 +4952,7 @@ MonoBehaviour:
     easeIn: {fileID: 0}
     easeOut: {fileID: 0}
     priority: 0
-    lookAtOffset: {x: 0, y: 1.55, z: 0}
+    lookAtOffset: {x: 0.27929688, y: 0.7558594, z: 0.06713867}
     followOffset: {x: 0, y: 0, z: 0}
     handheld:
       enabled: 0
@@ -4822,15 +5002,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   shot: {fileID: 11400000, guid: 116ca6e1686379f4ca3d48ec9eab62d5, type: 2}
   overrides:
-    mask: 72
+    mask: 73
     rigParams:
-      A: {x: 0, y: 0, z: 0}
+      A: {x: 0, y: 0.71771836, z: -3.5}
       B: {x: 0, y: 0, z: 0}
       C: {x: 0, y: 0, z: 0}
-      P0: 0
-      P1: 0
-      P2: 0
-      P3: 0
+      P0: 0.12
+      P1: 1.6
+      P2: 1.2
+      P3: 0.6
       I0: 0
       I1: 0
     compositionOffset: {x: 0, y: 0, z: 0}
@@ -4851,7 +5031,7 @@ MonoBehaviour:
     easeIn: {fileID: 0}
     easeOut: {fileID: 0}
     priority: 0
-    lookAtOffset: {x: 0, y: 1.55, z: 0}
+    lookAtOffset: {x: 0.034179688, y: 0.6513519, z: -0.05508423}
     followOffset: {x: 0, y: 0, z: 0}
     handheld:
       enabled: 0
@@ -4979,7 +5159,6 @@ MonoBehaviour:
     m_DisplayName: "\u8FD0\u955C\u8F93\u51FA\u76F8\u673A"
   m_Markers:
     m_Objects: []
-  TrackPriority: 0
 --- !u!114 &7682251741342254603
 MonoBehaviour:
   m_ObjectHideFlags: 1
@@ -4994,16 +5173,16 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   shot: {fileID: 11400000, guid: be514c87173a36a4087a8bb6604e5daf, type: 2}
   overrides:
-    mask: 72
+    mask: 73
     rigParams:
       A: {x: 0, y: 0, z: 0}
       B: {x: 0, y: 0, z: 0}
       C: {x: 0, y: 0, z: 0}
-      P0: 0
-      P1: 0
+      P0: 0.35
+      P1: 0.65534115
       P2: 0
       P3: 0
-      I0: 0
+      I0: 1
       I1: 0
     compositionOffset: {x: 0, y: 0, z: 0}
     fov: 40
@@ -5023,7 +5202,7 @@ MonoBehaviour:
     easeIn: {fileID: 0}
     easeOut: {fileID: 0}
     priority: 0
-    lookAtOffset: {x: 0.15232873, y: 1.5041499, z: 0.33153078}
+    lookAtOffset: {x: 0.21972656, y: 0.58436584, z: 0.8225708}
     followOffset: {x: 0, y: 0, z: 0}
     handheld:
       enabled: 0
@@ -5073,7 +5252,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   shot: {fileID: 11400000, guid: b4291c164898c2b40851a130581ac660, type: 2}
   overrides:
-    mask: 0
+    mask: 64
     rigParams:
       A: {x: 0, y: 0, z: 0}
       B: {x: 0, y: 0, z: 0}
@@ -5102,7 +5281,7 @@ MonoBehaviour:
     easeIn: {fileID: 0}
     easeOut: {fileID: 0}
     priority: 0
-    lookAtOffset: {x: 0, y: 0, z: 0}
+    lookAtOffset: {x: -0.020290911, y: 0.62954986, z: -0.09838867}
     followOffset: {x: 0, y: 0, z: 0}
     handheld:
       enabled: 0
