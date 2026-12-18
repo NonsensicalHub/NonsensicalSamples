@@ -2,6 +2,7 @@ using System.Collections.Generic;
 using System.IO;
 using System.Text;
 using HikvisionAgv;
+using NonsensicalKit.Core;
 using NonsensicalKit.ScriptAnimation;
 using UnityEditor;
 using UnityEngine;
@@ -18,7 +19,7 @@ namespace HikvisionAgv.Editor
         [SerializeField] bool m_rebuildEdges = true;
         [SerializeField] bool m_disableAutoLink = true;
 
-        [MenuItem("Tools/NonsensicalKit/Frame/海康/导入海康 AGV 地图到路网")]
+        [MenuItem("Tools/NonsensicalKit/Frame/海康/导入海康 AGV 地图到路网", false, NonsensicalKitMenu.Frame.HikvisionMapImport)]
         public static void Open()
         {
             var window = GetWindow<HikvisionMapImporterWindow>("海康地图导入");

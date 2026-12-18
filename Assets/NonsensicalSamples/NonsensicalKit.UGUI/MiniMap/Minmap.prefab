@@ -178,7 +178,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 241498999864082770}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: MiniMapManager, Assembly-CSharp
         m_MethodName: OnSwitchMinEvent
         m_Mode: 1
@@ -664,10 +664,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   m_resizeRect: {fileID: 241499000734595908}
   m_minSize: {x: 150, y: 100}
-  m_cursorH: {fileID: 2800000, guid: ec81a281a3048ac4a8a5d4ffd94d10f1, type: 3}
-  m_cursorV: {fileID: 2800000, guid: 362b7adad2700e642b55edaae862a055, type: 3}
-  m_cursorDL: {fileID: 2800000, guid: 32a2e39a84e63e246b8a657f13bb9226, type: 3}
-  m_cursorDR: {fileID: 2800000, guid: fe29a9046fb105b4ea074e7fbae0c958, type: 3}
+  m_cursorH: {fileID: 2800000, guid: 61dccc1c8ab2c0843997abdf43203ac3, type: 3}
+  m_cursorV: {fileID: 2800000, guid: a8c5d0f4997d5ee479d2a9ea5cf10f8a, type: 3}
+  m_cursorDL: {fileID: 2800000, guid: e7781bbd6e406554fbb7e8326baf683a, type: 3}
+  m_cursorDR: {fileID: 2800000, guid: 7146847de84fa4b46a718425fd30fd1a, type: 3}
   m_OnResize:
     m_PersistentCalls:
       m_Calls:

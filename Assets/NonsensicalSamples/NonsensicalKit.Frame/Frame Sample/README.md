@@ -9,7 +9,7 @@
 | `ThirdParty/` | 不附带 XCharts，也不附带 ZCalendar。日历在 `frame.wms` 包的 `ThirdParty/ZCalendar` |
 | `Adapters/HighlightPlus/` | 向 `FocusPointManager.HighlightHandler` 注入 HighlightPlus 实现 |
 | `WindowExamples/` | 通用 Window 演示（非 WMS） |
-| `Scenes/` | `FrameWindowExample.unity`、`UIFrame.unity` |
+| `Scenes/` | `FrameWindowExample.unity` |
 | `Editor/`、`Tools/`、`Video/` | 示例编辑器、工具与视频资源 |
 
 ## 与宿主 Services 的分工
