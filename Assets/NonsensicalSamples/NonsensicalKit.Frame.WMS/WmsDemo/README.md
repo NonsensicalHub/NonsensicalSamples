@@ -16,3 +16,4 @@
 
 - `Scripts/SearchToolExample.cs`：库存搜索 + DetailLabel 示例（依赖 `Frame.BizKit.WMS.ZCalendar`，日历在本包 `ThirdParty/ZCalendar`）。
 - `Scripts/DetailLabelPanelSample.cs`：旧 Demo 占位，可删。
+- `EquipmentStatus/`：设备管理在线状态采集（有 `frame.hikvision` 才编译）。

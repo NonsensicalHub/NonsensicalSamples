@@ -2,7 +2,7 @@
 
 # Frame Sample — Frame 示例
 
-本目录是 **Frame 的示例**，与 `Frame/`（框架本体）分离，不进入 `Frame.Core` 的硬依赖。海康对接不在本示例里。
+本目录是 **Frame 的示例**，与 `Frame/`（框架本体）分离，不进入 `Frame.Core` 的硬依赖。海康对接在可选包 `frame.hikvision`，不在本示例里。
 
 | 子目录 | 内容 |
 |--------|------|

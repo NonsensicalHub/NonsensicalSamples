@@ -56,6 +56,20 @@
         "com.unity.timeline": "1.6.5"
       }
     },
+    "com.nonsensicallab.nonsensicalkit.frame.hikvision": {
+      "version": "file:../Kits/com.nonsensicallab.nonsensicalkit.frame.hikvision",
+      "depth": 0,
+      "source": "local",
+      "dependencies": {
+        "com.cysharp.unitask": "2.3.1",
+        "com.nonsensicallab.nonsensicalkit.core": "1.0.0",
+        "com.nonsensicallab.nonsensicalkit.digitaltwin": "1.0.0",
+        "com.nonsensicallab.nonsensicalkit.frame": "1.0.0",
+        "com.nonsensicallab.nonsensicalkit.frame.wms": "1.0.0",
+        "com.nonsensicallab.nonsensicalkit.scriptanimation": "1.0.0",
+        "com.unity.nuget.newtonsoft-json": "3.2.1"
+      }
+    },
     "com.nonsensicallab.nonsensicalkit.frame.wms": {
       "version": "file:../Kits/com.nonsensicallab.nonsensicalkit.frame.wms",
       "depth": 0,
@@ -219,7 +233,7 @@
       }
     },
     "com.unity.ide.rider": {
-      "version": "3.0.31",
+      "version": "3.0.40",
       "depth": 0,
       "source": "registry",
       "dependencies": {
@@ -367,7 +381,7 @@
       }
     },
     "com.unity.visualscripting": {
-      "version": "1.9.4",
+      "version": "1.9.11",
       "depth": 0,
       "source": "registry",
       "dependencies": {

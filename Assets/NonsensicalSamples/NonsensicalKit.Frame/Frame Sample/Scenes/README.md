@@ -26,7 +26,7 @@
 ### 不需要
 
 - 不需要 `Resources/Services`（MQTT / DigitalTwinUIManager）
-- 不需要 AGV / Highlight 适配器。海康对接不在示例里
+- 不需要 AGV / Highlight 适配器。海康对接在可选包 `frame.hikvision`，不在本示例里
 
 ### 若打不开窗
 
