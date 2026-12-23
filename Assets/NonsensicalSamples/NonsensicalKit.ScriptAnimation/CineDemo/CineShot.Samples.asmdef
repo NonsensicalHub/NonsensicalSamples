@@ -5,6 +5,9 @@
         "NonsensicalKit.CineShot.Core",
         "NonsensicalKit.CineShot.Compat",
         "NonsensicalKit.CineShot.Output",
+        "NonsensicalKit.NaughtyAttributes",
+        "Cinemachine",
+        "Unity.Cinemachine",
         "Unity.Timeline",
         "Unity.InputSystem",
         "Unity.TextMeshPro"
@@ -17,6 +20,16 @@
     "autoReferenced": true,
     "defineConstraints": [],
     "versionDefines": [
+        {
+            "name": "com.unity.cinemachine",
+            "expression": "2.8.0",
+            "define": "CM_2_8_OR_NEWER"
+        },
+        {
+            "name": "com.unity.cinemachine",
+            "expression": "[3.0.0,999.0.0)",
+            "define": "CM_V3_OR_NEWER"
+        },
         {
             "name": "com.unity.inputsystem",
             "expression": "1.0.0",

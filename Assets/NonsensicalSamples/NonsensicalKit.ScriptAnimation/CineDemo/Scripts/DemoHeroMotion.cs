@@ -44,7 +44,9 @@ namespace CineShot.Samples
                 return;
             double clipStart;
             bool moving = TryWalkClip(m_Director.time, out clipStart);
-            var pos = m_Origin;
+            var pos = transform.position;
+            pos.x = m_Origin.x;
+            pos.z = m_Origin.z;
             if (moving)
                 pos.z += (float)(m_Director.time - clipStart) * m_Speed;
             transform.position = pos;
