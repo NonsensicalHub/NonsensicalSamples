@@ -9,6 +9,7 @@
     "com.nonsensicallab.nonsensicalkit.frame.wms": "file:../Kits/com.nonsensicallab.nonsensicalkit.frame.wms",
     "com.nonsensicallab.nonsensicalkit.gameplay": "file:../Kits/com.nonsensicallab.nonsensicalkit.gameplay",
     "com.nonsensicallab.nonsensicalkit.practicum": "file:../Kits/com.nonsensicallab.nonsensicalkit.practicum",
+    "com.nonsensicallab.nonsensicalkit.visualmotion": "file:../Kits/com.nonsensicallab.nonsensicalkit.visualmotion",
     "com.nonsensicallab.nonsensicalkit.scriptanimation": "file:../Kits/com.nonsensicallab.nonsensicalkit.scriptanimation",
     "com.nonsensicallab.nonsensicalkit.setting": "file:../Kits/com.nonsensicallab.nonsensicalkit.setting",
     "com.nonsensicallab.nonsensicalkit.ugui": "file:../Kits/com.nonsensicallab.nonsensicalkit.ugui",

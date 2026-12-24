@@ -108,6 +108,17 @@
         "com.unity.textmeshpro": "3.0.9"
       }
     },
+    "com.nonsensicallab.nonsensicalkit.visualmotion": {
+      "version": "file:../Kits/com.nonsensicallab.nonsensicalkit.visualmotion",
+      "depth": 0,
+      "source": "local",
+      "dependencies": {
+        "com.nonsensicallab.nonsensicalkit.core": "1.0.0",
+        "com.nonsensicallab.nonsensicalkit.ugui": "1.0.0",
+        "com.unity.cinemachine": "2.10.3",
+        "com.unity.textmeshpro": "3.0.9"
+      }
+    },
     "com.nonsensicallab.nonsensicalkit.scriptanimation": {
       "version": "file:../Kits/com.nonsensicallab.nonsensicalkit.scriptanimation",
       "depth": 0,

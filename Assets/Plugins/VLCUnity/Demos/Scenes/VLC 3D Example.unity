@@ -624,7 +624,7 @@ MonoBehaviour:
   screen: {fileID: 4240401510708344053}
   canvasScreen: {fileID: 0}
   texture: {fileID: 0}
-  path: rtsp://admin:zxck2024@192.168.169.112:554/h264/ch1/main/av_stream
+  path: rtsp://192.168.169.112:554/h264/ch1/main/av_stream
   flipTextureX: 1
   flipTextureY: 1
   playOnAwake: 1

@@ -1,0 +1,26 @@
+{
+    "name": "NonsensicalKit.VisualMotion.Demo",
+    "rootNamespace": "NonsensicalKit.VisualMotion.Demo",
+    "references": [
+        "NonsensicalKit.VisualMotion.Common",
+        "NonsensicalKit.VisualMotion.Camera",
+        "NonsensicalKit.VisualMotion.UI",
+        "NonsensicalKit.Core.Runtime",
+        "Unity.TextMeshPro"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.unity.textmeshpro",
+            "expression": "1.0.0",
+            "define": "TEXTMESHPRO_PRESENT"
+        }
+    ],
+    "noEngineReferences": false
+}
